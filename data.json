@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T10:20:05Z",
+  "last_updated": "2026-12-10T13:39:46Z",
   "data_status": "auto_refreshed",
   "note": "Per-priority scores are computed by refresh.py from raw benchmark values (raw_benchmarks). Each model's score_basis/score_detail shows the inputs. Model names/versions are auto-detected from vendor release pages.",
   "weights": {
@@ -66,7 +66,7 @@
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -78,7 +78,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -101,7 +101,7 @@
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -124,7 +124,7 @@
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -147,7 +147,7 @@
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -203,7 +203,7 @@
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -215,7 +215,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -238,7 +238,7 @@
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -261,7 +261,7 @@
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -284,7 +284,7 @@
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -340,7 +340,7 @@
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -352,7 +352,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -375,7 +375,7 @@
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -398,7 +398,7 @@
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -421,7 +421,7 @@
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -477,7 +477,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -489,7 +489,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -512,7 +512,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -535,7 +535,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -558,7 +558,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -614,7 +614,7 @@
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -626,7 +626,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -649,7 +649,7 @@
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -672,7 +672,7 @@
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -695,7 +695,7 @@
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -751,7 +751,7 @@
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -763,7 +763,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -786,7 +786,7 @@
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -809,7 +809,7 @@
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -832,7 +832,7 @@
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -888,7 +888,7 @@
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -900,7 +900,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -923,7 +923,7 @@
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -946,7 +946,7 @@
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -969,7 +969,7 @@
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1025,7 +1025,7 @@
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1037,7 +1037,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1060,7 +1060,7 @@
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1083,7 +1083,7 @@
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1106,7 +1106,7 @@
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1162,7 +1162,7 @@
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1174,7 +1174,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1197,7 +1197,7 @@
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1220,7 +1220,7 @@
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1243,7 +1243,7 @@
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1299,7 +1299,7 @@
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1311,7 +1311,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1334,7 +1334,7 @@
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1357,7 +1357,7 @@
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1380,7 +1380,7 @@
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1436,7 +1436,7 @@
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1448,7 +1448,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1471,7 +1471,7 @@
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1494,7 +1494,7 @@
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1517,7 +1517,7 @@
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1573,7 +1573,7 @@
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1585,7 +1585,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1608,7 +1608,7 @@
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1631,7 +1631,7 @@
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1654,7 +1654,7 @@
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1710,7 +1710,7 @@
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1722,7 +1722,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1745,7 +1745,7 @@
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1768,7 +1768,7 @@
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1791,7 +1791,7 @@
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1847,7 +1847,7 @@
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1859,7 +1859,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1882,7 +1882,7 @@
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1905,7 +1905,7 @@
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1928,7 +1928,7 @@
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -1984,7 +1984,7 @@
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -1996,7 +1996,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2019,7 +2019,7 @@
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2042,7 +2042,7 @@
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2065,7 +2065,7 @@
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2121,7 +2121,7 @@
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -2133,7 +2133,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2156,7 +2156,7 @@
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2179,7 +2179,7 @@
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2202,7 +2202,7 @@
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2258,7 +2258,7 @@
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -2270,7 +2270,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2293,7 +2293,7 @@
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2316,7 +2316,7 @@
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2339,7 +2339,7 @@
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2395,7 +2395,7 @@
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -2407,7 +2407,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2430,7 +2430,7 @@
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2453,7 +2453,7 @@
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2476,7 +2476,7 @@
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2532,7 +2532,7 @@
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -2544,7 +2544,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2567,7 +2567,7 @@
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2590,7 +2590,7 @@
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2613,7 +2613,7 @@
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2669,7 +2669,7 @@
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -2681,7 +2681,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2704,7 +2704,7 @@
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2727,7 +2727,7 @@
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2750,7 +2750,7 @@
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2806,7 +2806,7 @@
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -2818,7 +2818,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2841,7 +2841,7 @@
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2864,7 +2864,7 @@
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2887,7 +2887,7 @@
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2943,7 +2943,7 @@
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -2955,7 +2955,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -2978,7 +2978,7 @@
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3001,7 +3001,7 @@
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3024,7 +3024,7 @@
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3080,7 +3080,7 @@
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -3092,7 +3092,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3115,7 +3115,7 @@
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3138,7 +3138,7 @@
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3161,7 +3161,7 @@
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3217,7 +3217,7 @@
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -3229,7 +3229,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3252,7 +3252,7 @@
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3275,7 +3275,7 @@
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3298,7 +3298,7 @@
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3336,14 +3336,14 @@
       "changelog": "(Auto-detected from Artificial Analysis releases)",
       "release_notes_url": "https://artificialanalysis.ai/leaderboards/models",
       "per_priority": {
-        "accuracy": 47,
+        "accuracy": 28,
         "long_context": 41,
         "agent": 4,
         "cost": 100
       },
       "score_detail": {
         "accuracy": {
-          "status": "measured",
+          "status": "partial",
           "inputs": [
             {
               "bench": "aa_intelligence_index",
@@ -3354,26 +3354,16 @@
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
-              "stale": false
-            },
-            {
-              "bench": "benchlm",
-              "name": "BenchLM",
-              "value": 61.3,
-              "display": "61.3",
-              "score": 65.7,
-              "board_name": "GPT-6 Luna",
-              "effort": null,
-              "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
-          "missing": [],
+          "missing": [
+            "BenchLM"
+          ],
           "coverage": {
-            "measured": 2,
-            "total": 2,
+            "measured": 1,
+            "total": 1,
             "provisional": 0
           }
         },
@@ -3389,7 +3379,7 @@
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3412,7 +3402,7 @@
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3435,7 +3425,7 @@
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3448,18 +3438,18 @@
         }
       },
       "score_basis": {
-        "accuracy": "AA Intelligence Index (medium) 18.5 → 28 · BenchLM 61.3 → 66",
+        "accuracy": "AA Intelligence Index (medium) 18.5 → 28 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (medium) 13.8% → 41",
         "agent": "Terminal-Bench 4.0 (AA) (medium) 2.5% → 4",
         "cost": "AA Cost / Solved Task (medium) $0.23/solved → 100"
       },
       "coverage": {
-        "measured": 5,
-        "total": 5,
+        "measured": 4,
+        "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 48.0,
-      "composite_overall": 48
+      "composite_unrounded": 43.25,
+      "composite_overall": 43
     },
     {
       "id": "gpt_luna_high",
@@ -3473,14 +3463,14 @@
       "changelog": "(Auto-detected from Artificial Analysis releases)",
       "release_notes_url": "https://artificialanalysis.ai/leaderboards/models",
       "per_priority": {
-        "accuracy": 49,
+        "accuracy": 33,
         "long_context": 54,
         "agent": 7,
         "cost": 92
       },
       "score_detail": {
         "accuracy": {
-          "status": "measured",
+          "status": "partial",
           "inputs": [
             {
               "bench": "aa_intelligence_index",
@@ -3491,26 +3481,16 @@
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
-              "stale": false
-            },
-            {
-              "bench": "benchlm",
-              "name": "BenchLM",
-              "value": 61.3,
-              "display": "61.3",
-              "score": 65.7,
-              "board_name": "GPT-6 Luna",
-              "effort": null,
-              "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
-          "missing": [],
+          "missing": [
+            "BenchLM"
+          ],
           "coverage": {
-            "measured": 2,
-            "total": 2,
+            "measured": 1,
+            "total": 1,
             "provisional": 0
           }
         },
@@ -3526,7 +3506,7 @@
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3549,7 +3529,7 @@
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3572,7 +3552,7 @@
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3585,18 +3565,18 @@
         }
       },
       "score_basis": {
-        "accuracy": "AA Intelligence Index (high) 21.5 → 33 · BenchLM 61.3 → 66",
+        "accuracy": "AA Intelligence Index (high) 21.5 → 33 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (high) 18.2% → 54",
         "agent": "Terminal-Bench 4.0 (AA) (high) 4.5% → 7",
         "cost": "AA Cost / Solved Task (high) $0.34/solved → 92"
       },
       "coverage": {
-        "measured": 5,
-        "total": 5,
+        "measured": 4,
+        "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 50.5,
-      "composite_overall": 50
+      "composite_unrounded": 46.5,
+      "composite_overall": 46
     },
     {
       "id": "gpt_luna_xhigh",
@@ -3610,14 +3590,14 @@
       "changelog": "(Auto-detected from Artificial Analysis releases)",
       "release_notes_url": "https://artificialanalysis.ai/leaderboards/models",
       "per_priority": {
-        "accuracy": 51,
+        "accuracy": 36,
         "long_context": 56,
         "agent": 12,
         "cost": 87
       },
       "score_detail": {
         "accuracy": {
-          "status": "measured",
+          "status": "partial",
           "inputs": [
             {
               "bench": "aa_intelligence_index",
@@ -3628,26 +3608,16 @@
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
-              "stale": false
-            },
-            {
-              "bench": "benchlm",
-              "name": "BenchLM",
-              "value": 61.3,
-              "display": "61.3",
-              "score": 65.7,
-              "board_name": "GPT-6 Luna",
-              "effort": null,
-              "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
-          "missing": [],
+          "missing": [
+            "BenchLM"
+          ],
           "coverage": {
-            "measured": 2,
-            "total": 2,
+            "measured": 1,
+            "total": 1,
             "provisional": 0
           }
         },
@@ -3663,7 +3633,7 @@
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3686,7 +3656,7 @@
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3709,7 +3679,7 @@
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3722,18 +3692,18 @@
         }
       },
       "score_basis": {
-        "accuracy": "AA Intelligence Index (xhigh) 23.5 → 36 · BenchLM 61.3 → 66",
+        "accuracy": "AA Intelligence Index (xhigh) 23.5 → 36 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (xhigh) 18.6% → 56",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 8.1% → 12",
         "cost": "AA Cost / Solved Task (xhigh) $0.44/solved → 87"
       },
       "coverage": {
-        "measured": 5,
-        "total": 5,
+        "measured": 4,
+        "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 51.5,
-      "composite_overall": 52
+      "composite_unrounded": 47.75,
+      "composite_overall": 48
     },
     {
       "id": "gpt_luna_max",
@@ -3747,14 +3717,14 @@
       "changelog": "(Auto-detected from Artificial Analysis releases)",
       "release_notes_url": "https://artificialanalysis.ai/leaderboards/models",
       "per_priority": {
-        "accuracy": 54,
+        "accuracy": 43,
         "long_context": 68,
         "agent": 19,
         "cost": 83
       },
       "score_detail": {
         "accuracy": {
-          "status": "measured",
+          "status": "partial",
           "inputs": [
             {
               "bench": "aa_intelligence_index",
@@ -3765,26 +3735,16 @@
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
-              "stale": false
-            },
-            {
-              "bench": "benchlm",
-              "name": "BenchLM",
-              "value": 61.3,
-              "display": "61.3",
-              "score": 65.7,
-              "board_name": "GPT-6 Luna",
-              "effort": null,
-              "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
-          "missing": [],
+          "missing": [
+            "BenchLM"
+          ],
           "coverage": {
-            "measured": 2,
-            "total": 2,
+            "measured": 1,
+            "total": 1,
             "provisional": 0
           }
         },
@@ -3800,7 +3760,7 @@
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3823,7 +3783,7 @@
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3846,7 +3806,7 @@
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3859,18 +3819,18 @@
         }
       },
       "score_basis": {
-        "accuracy": "AA Intelligence Index (max) 27.9 → 43 · BenchLM 61.3 → 66",
+        "accuracy": "AA Intelligence Index (max) 27.9 → 43 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (max) 22.8% → 68",
         "agent": "Terminal-Bench 4.0 (AA) (max) 12.6% → 19",
         "cost": "AA Cost / Solved Task (max) $0.55/solved → 83"
       },
       "coverage": {
-        "measured": 5,
-        "total": 5,
+        "measured": 4,
+        "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 56.0,
-      "composite_overall": 56
+      "composite_unrounded": 53.25,
+      "composite_overall": 53
     },
     {
       "id": "gemini_3_1_pro",
@@ -3915,7 +3875,7 @@
               "board_name": "Gemini 3.1 Pro Preview",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -3938,7 +3898,7 @@
               "board_name": "Gemini 3.1 Pro Preview",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4012,7 +3972,7 @@
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -4024,7 +3984,7 @@
               "board_name": "Gemini 4 Carbon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4047,7 +4007,7 @@
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4070,7 +4030,7 @@
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4093,7 +4053,7 @@
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4155,7 +4115,7 @@
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -4167,7 +4127,7 @@
               "board_name": "Gemini 4 Carbon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4190,7 +4150,7 @@
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4213,7 +4173,7 @@
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4236,7 +4196,7 @@
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4298,7 +4258,7 @@
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -4310,7 +4270,7 @@
               "board_name": "Gemini 4 Neon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4333,7 +4293,7 @@
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4356,7 +4316,7 @@
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4379,7 +4339,7 @@
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4441,7 +4401,7 @@
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -4453,7 +4413,7 @@
               "board_name": "Gemini 4 Neon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4476,7 +4436,7 @@
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4499,7 +4459,7 @@
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4522,7 +4482,7 @@
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4584,7 +4544,7 @@
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -4596,7 +4556,7 @@
               "board_name": "Gemini 4 Neon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4619,7 +4579,7 @@
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4642,7 +4602,7 @@
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4665,7 +4625,7 @@
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4727,7 +4687,7 @@
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -4739,7 +4699,7 @@
               "board_name": "Gemini 4 Argon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4762,7 +4722,7 @@
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4785,7 +4745,7 @@
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4808,7 +4768,7 @@
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4870,7 +4830,7 @@
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -4882,7 +4842,7 @@
               "board_name": "Gemini 4 Argon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4905,7 +4865,7 @@
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4928,7 +4888,7 @@
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -4951,7 +4911,7 @@
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5013,7 +4973,7 @@
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -5025,7 +4985,7 @@
               "board_name": "Gemini 4 Hydrogen",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5048,7 +5008,7 @@
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5071,7 +5031,7 @@
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5094,7 +5054,7 @@
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5156,7 +5116,7 @@
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -5168,7 +5128,7 @@
               "board_name": "Gemini 4 Hydrogen",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5191,7 +5151,7 @@
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5214,7 +5174,7 @@
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5237,7 +5197,7 @@
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5299,7 +5259,7 @@
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -5311,7 +5271,7 @@
               "board_name": "Gemini 4 Hydrogen",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5334,7 +5294,7 @@
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5357,7 +5317,7 @@
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5380,7 +5340,7 @@
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5436,7 +5396,7 @@
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -5448,7 +5408,7 @@
               "board_name": "Gemini 3.8 Flash",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5471,7 +5431,7 @@
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5494,7 +5454,7 @@
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5517,7 +5477,7 @@
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5573,7 +5533,7 @@
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -5585,7 +5545,7 @@
               "board_name": "Gemini 3.8 Flash",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5608,7 +5568,7 @@
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5631,7 +5591,7 @@
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5654,7 +5614,7 @@
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5715,7 +5675,7 @@
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5740,7 +5700,7 @@
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5763,7 +5723,7 @@
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5786,7 +5746,7 @@
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5842,7 +5802,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -5854,7 +5814,7 @@
               "board_name": "Grok 4.6",
               "effort": null,
               "inherited": true,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5877,7 +5837,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5900,7 +5860,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5923,7 +5883,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -5979,7 +5939,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -5991,7 +5951,7 @@
               "board_name": "Grok 4.6",
               "effort": null,
               "inherited": true,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6014,7 +5974,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6037,7 +5997,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6060,7 +6020,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6116,7 +6076,7 @@
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             },
             {
@@ -6128,7 +6088,7 @@
               "board_name": "Grok 4.6",
               "effort": null,
               "inherited": true,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6151,7 +6111,7 @@
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6174,7 +6134,7 @@
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6197,7 +6157,7 @@
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-09",
+              "as_of": "2026-12-10",
               "stale": false
             }
           ],
@@ -6232,7 +6192,7 @@
         "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
         "description": "Composite of 10 hard evals",
         "lower_better": false,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6278,7 +6238,7 @@
         "url": "https://benchlm.ai/compare",
         "description": "Composite across verified benchmarks",
         "lower_better": false,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6326,7 +6286,7 @@
         "url": "https://artificialanalysis.ai/evaluations/gdp-pdf",
         "description": "Reasoning & granular instruction following over long professional PDFs",
         "lower_better": false,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6374,7 +6334,7 @@
         "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
         "description": "Agentic terminal tasks",
         "lower_better": false,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6422,7 +6382,7 @@
         "url": "https://artificialanalysis.ai/leaderboards/models",
         "description": "Expected $/solved task: AA Cost per Task ÷ (Intelligence Index / 100)",
         "lower_better": true,
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "stale": false,
         "scope": "tracked models",
         "top5": [
@@ -6466,7 +6426,7 @@
   },
   "raw_benchmarks": {
     "benchlm": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "Claude Fable 5.2": 93.3,
         "Gemini 4 Neon": 92.5,
@@ -6488,20 +6448,21 @@
         "GPT-5.6 Sol": 73.5,
         "Step 5": 72.5,
         "Muse Wonder": 71.4,
+        "Amazon Ergo": 71.2,
+        "DeepSeek V4.1 Flash 1017": 70.7,
         "Qwen4 Max": 70.7,
-        "DeepSeek V4.1 Flash 1017": 70.6,
         "GPT-5.5 Pro": 70.2,
         "Kimi K3.1 Pro": 70.1,
+        "Hy4": 69.5,
         "GPT-5.5": 69.3,
-        "Hy4": 68.4,
         "GPT-5.4 Pro": 68.3,
         "Hy4 preview": 68.1,
         "Gemini 3.8 Flash": 67.9,
         "MiniMax M3.1 Flash": 67.3,
         "Gemini 3.7 Flash": 66.6,
         "Ling 3.1 Flash": 66.6,
-        "Claude Opus 4.8": 66.5,
         "GPT-5.6 Terra": 66.4,
+        "Claude Opus 4.8": 66.4,
         "Inkling 2 Small": 65.8,
         "Grok 4.6": 65.3,
         "Qwen3.8 Max": 65.3,
@@ -6509,19 +6470,18 @@
         "GPT-5.2 Pro": 63.6,
         "GLM-5.4": 63.3,
         "Claude Haiku 5.5": 63.3,
-        "GPT-5.4": 63.1,
         "Claude Opus 4.7": 63.1,
+        "GPT-5.4": 63.1,
         "GLM-5.3": 63.0,
         "Ornith-1.5-397B": 63.0,
         "MiMo-V2.6-Pro": 62.9,
         "MiMo-V2.6-Flash": 62.6,
         "Step 5 Preview": 62.5,
-        "Gemini 3.6 Flash": 61.7,
-        "GPT-6 Luna": 61.3
+        "Gemini 3.6 Flash": 61.8
       }
     },
     "deepswe": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "gpt-6-astra (xhigh)": 74.115,
         "gemini-3-8-flash (high)": 73.8255,
@@ -6596,7 +6556,7 @@
       }
     },
     "metr": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "Claude 3.5 Sonnet (2024-06-20)": 0.1899,
         "Claude 3.5 Sonnet (2024-10-22)": 0.342,
@@ -6626,7 +6586,7 @@
       }
     },
     "aa_intelligence_index": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 30.8701,
         "Apodex 1.1": 13.7218,
@@ -6804,11 +6764,15 @@
         "GLM-5.4 (High)": 35.8565,
         "Nanbeige4.3-3B": 14.8909,
         "Muse Ember 1.1 (Max)": 40.7613,
-        "Solar Mini 4.5": 24.4526
+        "Solar Mini 4.5": 24.4526,
+        "MiniMax-M4 (Medium)": 41.2744,
+        "MiniMax-M4 (Xhigh)": 41.6476,
+        "MiniMax-M4 (High)": 40.2339,
+        "MiniMax-M4 (Low)": 40.1594
       }
     },
     "aa_terminalbench_v4": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "Gemini 4 Carbon (High)": 65.1515,
         "Claude Opus 5.5 (Max, Default Fallback)": 59.596,
@@ -7102,7 +7066,7 @@
       }
     },
     "aa_tau_banking": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "GPT-6 Astra (Max)": 41.4433,
         "GPT-6 Astra (Xhigh)": 43.0928,
@@ -7318,7 +7282,7 @@
       }
     },
     "aa_gdp": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 20.2,
         "Apodex 1.1": 11.2,
@@ -7501,11 +7465,15 @@
         "GLM-5.4 (High)": 20.4,
         "Nanbeige4.3-3B": 9.2,
         "Muse Ember 1.1 (Max)": 27.4,
-        "Solar Mini 4.5": 13.0
+        "Solar Mini 4.5": 13.0,
+        "MiniMax-M4 (Medium)": 28.2,
+        "MiniMax-M4 (Xhigh)": 27.0,
+        "MiniMax-M4 (High)": 27.0,
+        "MiniMax-M4 (Low)": 26.2
       }
     },
     "aa_cost_solved": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 2.5288,
         "Apodex 1.1": 5.5695,
@@ -7631,11 +7599,15 @@
         "Ling 3.2 Flash": 2.3354,
         "GLM-5.4 (High)": 9.2084,
         "Muse Ember 1.1 (Max)": 0.1896,
-        "Solar Mini 4.5": 4.1561
+        "Solar Mini 4.5": 4.1561,
+        "MiniMax-M4 (Medium)": 3.4696,
+        "MiniMax-M4 (Xhigh)": 4.3402,
+        "MiniMax-M4 (High)": 3.8992,
+        "MiniMax-M4 (Low)": 3.2907
       }
     },
     "aa_cost_per_task": {
-      "fetched_at": "2026-12-09",
+      "fetched_at": "2026-12-10",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 0.7807,
         "Apodex 1.1": 0.7642,
@@ -7761,7 +7733,11 @@
         "Ling 3.2 Flash": 0.7627,
         "GLM-5.4 (High)": 3.3018,
         "Muse Ember 1.1 (Max)": 0.0773,
-        "Solar Mini 4.5": 1.0163
+        "Solar Mini 4.5": 1.0163,
+        "MiniMax-M4 (Medium)": 1.432,
+        "MiniMax-M4 (Xhigh)": 1.8076,
+        "MiniMax-M4 (High)": 1.5688,
+        "MiniMax-M4 (Low)": 1.3215
       }
     }
   },

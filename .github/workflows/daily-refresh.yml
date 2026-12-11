@@ -6,18 +6,21 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:  # allow manual triggers from the Actions tab
 
-permissions:
-  contents: write  # needed to commit data.json updates back to the repo
+permissions: {}
 
 jobs:
-  refresh:
+  scrape:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: "3.12"
           cache: "pip"
@@ -30,8 +33,35 @@ jobs:
         env:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
 
-      - name: Commit changes if data.json updated
+      - name: Upload refreshed data.json
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808 # v4.3.3
+        with:
+          name: refreshed-data
+          path: data.json
+          retention-days: 1
+
+  commit:
+    needs: scrape
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Download refreshed data.json
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.1.8
+        with:
+          name: refreshed-data
+          path: .
+
+      - name: Validate and commit data.json if changed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          python3 -c 'import json; json.load(open("data.json", encoding="utf-8"))'
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git diff --quiet data.json; then
@@ -39,5 +69,6 @@ jobs:
           else
             git add data.json
             git commit -m "Daily refresh: $(date -u +%Y-%m-%d)"
-            git push
+            AUTH_HEADER="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')"
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH_HEADER}" push origin HEAD
           fi

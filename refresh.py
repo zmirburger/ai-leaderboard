@@ -485,7 +485,7 @@ def _supplement_aa_model_pages(out, releases_arr):
     decoder = json.JSONDecoder()
     for rel in releases_arr:
         slug = rel.get("slug")
-        if not slug or slug in seen_slugs:
+        if not slug or not isinstance(slug, str) or not re.fullmatch(r"[a-zA-Z0-9._-]+", slug) or slug in seen_slugs:
             continue
         rel_keys = [norm_name(rel.get("name") or "")] + [norm_name(mn) for mn in (rel.get("modelNames") or [])]
         if not any(k in missing for k in rel_keys):
@@ -913,7 +913,12 @@ def update_benchmarks(data):
             elif old and len(values) < len(old) / 2:
                 print(f"  {bench_id}: only {len(values)} rows vs {len(old)} cached, looks like a broken parse; kept cache")
                 continue
-            values = {k: round(v, 4) for k, v in values.items()}
+            cleaned_values = {}
+            for k, v in values.items():
+                clean_k = re.sub(r"[<>\x00-\x1f\x7f]", "", str(k)).strip()[:200]
+                if clean_k and isinstance(v, (int, float)):
+                    cleaned_values[clean_k] = round(v, 4)
+            values = cleaned_values
             if values != old:
                 changes.append(f"{bench_id}: {len(values)} rows")
             cache[bench_id] = {"fetched_at": now, "values": values}

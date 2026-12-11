@@ -19,7 +19,7 @@ Personal dashboard tracking the current leading AI model across Zmir's four prio
 
 | Request | What to do |
 |---------|-----------|
-| "Refresh my AI dashboard" | `cd C:\Users\User\cowork\ai_leaderboard && python refresh.py && git add -A && git commit -m "manual refresh" && git push` |
+| "Refresh my AI dashboard" | `python refresh.py && git add data.json && git commit -m "manual refresh" && git push` |
 | "Change weights to X/Y/Z" | Edit `weights` block in data.json, then run `python refresh.py` (it recomputes composites) |
 | "Add benchmark Y" | Add a fetcher returning `{bench_id: {model_name: value}}` for the whole board to `SOURCES`, and a `BENCHMARKS` entry (priority, unit, scale, direction) in refresh.py |
 | "Drop benchmark Z" | Remove its `BENCHMARKS` entry (and fetcher if unused) in refresh.py; its `raw_benchmarks` cache entry is then ignored |

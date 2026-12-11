@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:39:46Z",
+  "last_updated": "2026-12-11T14:10:31Z",
   "data_status": "auto_refreshed",
   "note": "Per-priority scores are computed by refresh.py from raw benchmark values (raw_benchmarks). Each model's score_basis/score_detail shows the inputs. Model names/versions are auto-detected from vendor release pages.",
   "weights": {
@@ -10,8 +10,8 @@
   },
   "best_overall": {
     "model": "GPT-6.2 Sol (Medium)",
-    "composite": 83,
-    "rationale": "Computed from benchmarks: accuracy 86, long context 87, agent 84, cost 76 → 83.25. Next: GPT-6.2 Sol (High) 83.00; GPT-6.2 Sol (Max) 82.50; GPT-6.2 Sol (Xhigh) 81.75; Gemini 4 Neon (High) 81.00. Not ranked (missing data): Gemini 3.1 Pro (accuracy, cost)."
+    "composite": 84,
+    "rationale": "Computed from benchmarks: accuracy 86, long context 87, agent 84, cost 78 → 83.75. Next: GPT-6.2 Sol (High) 83.25; GPT-6.2 Sol (Max) 83.00; GPT-6.2 Sol (Xhigh) 82.00; Gemini 4 Neon (High) 81.25. Not ranked (missing data): Gemini 3.1 Pro (accuracy, cost)."
   },
   "best_per_priority": {
     "accuracy": {
@@ -31,7 +31,7 @@
     },
     "cost": {
       "model": "GPT-6 Luna (Medium)",
-      "summary": "AA Cost / Solved Task (medium) $0.23/solved → 100",
+      "summary": "AA Cost / Solved Task (medium) $0.25/solved → 100",
       "supporting": "AA Cost / Solved Task"
     }
   },
@@ -66,7 +66,7 @@
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -78,7 +78,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -101,7 +101,7 @@
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -124,7 +124,7 @@
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -143,11 +143,11 @@
               "name": "AA Cost / Solved Task",
               "value": 6.7515,
               "display": "$6.75/solved",
-              "score": 34.8,
+              "score": 35.3,
               "board_name": "Claude Fable 5.2 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -203,7 +203,7 @@
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -215,7 +215,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -238,7 +238,7 @@
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -261,7 +261,7 @@
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -280,11 +280,11 @@
               "name": "AA Cost / Solved Task",
               "value": 14.6728,
               "display": "$14.67/solved",
-              "score": 19.8,
+              "score": 20.1,
               "board_name": "Claude Fable 5.2 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -325,7 +325,7 @@
         "accuracy": 98,
         "long_context": 64,
         "agent": 92,
-        "cost": 10
+        "cost": 11
       },
       "score_detail": {
         "accuracy": {
@@ -340,7 +340,7 @@
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -352,7 +352,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -375,7 +375,7 @@
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -398,7 +398,7 @@
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -417,11 +417,11 @@
               "name": "AA Cost / Solved Task",
               "value": 23.8338,
               "display": "$23.83/solved",
-              "score": 10.4,
+              "score": 10.6,
               "board_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -437,14 +437,14 @@
         "accuracy": "AA Intelligence Index (xhigh) 62.2 → 96 · BenchLM 93.3 → 100",
         "long_context": "GDP.pdf (AA) (xhigh) 21.4% → 64",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 61.6% → 92",
-        "cost": "AA Cost / Solved Task (xhigh) $23.83/solved → 10"
+        "cost": "AA Cost / Solved Task (xhigh) $23.83/solved → 11"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 66.0,
+      "composite_unrounded": 66.25,
       "composite_overall": 66
     },
     {
@@ -477,7 +477,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -489,7 +489,7 @@
               "board_name": "Claude Fable 5.2",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -512,7 +512,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -535,7 +535,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -558,7 +558,7 @@
               "board_name": "Claude Fable 5.2 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -599,7 +599,7 @@
         "accuracy": 81,
         "long_context": 77,
         "agent": 78,
-        "cost": 40
+        "cost": 41
       },
       "score_detail": {
         "accuracy": {
@@ -614,7 +614,7 @@
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -626,7 +626,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -649,7 +649,7 @@
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -672,7 +672,7 @@
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -691,11 +691,11 @@
               "name": "AA Cost / Solved Task",
               "value": 5.0791,
               "display": "$5.08/solved",
-              "score": 40.2,
+              "score": 40.9,
               "board_name": "Claude Opus 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -711,14 +711,14 @@
         "accuracy": "AA Intelligence Index (medium) 48.3 → 74 · BenchLM 82.4 → 88",
         "long_context": "GDP.pdf (AA) (medium) 25.6% → 77",
         "agent": "Terminal-Bench 4.0 (AA) (medium) 52.5% → 78",
-        "cost": "AA Cost / Solved Task (medium) $5.08/solved → 40"
+        "cost": "AA Cost / Solved Task (medium) $5.08/solved → 41"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 69.0,
+      "composite_unrounded": 69.25,
       "composite_overall": 69
     },
     {
@@ -736,7 +736,7 @@
         "accuracy": 84,
         "long_context": 86,
         "agent": 84,
-        "cost": 35
+        "cost": 36
       },
       "score_detail": {
         "accuracy": {
@@ -751,7 +751,7 @@
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -763,7 +763,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -786,7 +786,7 @@
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -809,7 +809,7 @@
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -828,11 +828,11 @@
               "name": "AA Cost / Solved Task",
               "value": 6.6904,
               "display": "$6.69/solved",
-              "score": 34.9,
+              "score": 35.5,
               "board_name": "Claude Opus 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -848,14 +848,14 @@
         "accuracy": "AA Intelligence Index (high) 51.8 → 80 · BenchLM 82.4 → 88",
         "long_context": "GDP.pdf (AA) (high) 28.8% → 86",
         "agent": "Terminal-Bench 4.0 (AA) (high) 56.6% → 84",
-        "cost": "AA Cost / Solved Task (high) $6.69/solved → 35"
+        "cost": "AA Cost / Solved Task (high) $6.69/solved → 36"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 72.25,
+      "composite_unrounded": 72.5,
       "composite_overall": 72
     },
     {
@@ -873,7 +873,7 @@
         "accuracy": 89,
         "long_context": 80,
         "agent": 89,
-        "cost": 26
+        "cost": 27
       },
       "score_detail": {
         "accuracy": {
@@ -888,7 +888,7 @@
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -900,7 +900,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -923,7 +923,7 @@
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -946,7 +946,7 @@
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -965,11 +965,11 @@
               "name": "AA Cost / Solved Task",
               "value": 10.514,
               "display": "$10.51/solved",
-              "score": 26.2,
+              "score": 26.6,
               "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -985,14 +985,14 @@
         "accuracy": "AA Intelligence Index (xhigh) 57.5 → 89 · BenchLM 82.4 → 88",
         "long_context": "GDP.pdf (AA) (xhigh) 26.6% → 80",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 59.6% → 89",
-        "cost": "AA Cost / Solved Task (xhigh) $10.51/solved → 26"
+        "cost": "AA Cost / Solved Task (xhigh) $10.51/solved → 27"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 71.0,
+      "composite_unrounded": 71.25,
       "composite_overall": 71
     },
     {
@@ -1025,7 +1025,7 @@
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1037,7 +1037,7 @@
               "board_name": "Claude Opus 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1060,7 +1060,7 @@
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1083,7 +1083,7 @@
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1102,11 +1102,11 @@
               "name": "AA Cost / Solved Task",
               "value": 16.9749,
               "display": "$16.97/solved",
-              "score": 17.0,
+              "score": 17.3,
               "board_name": "Claude Opus 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1147,7 +1147,7 @@
         "accuracy": 65,
         "long_context": 60,
         "agent": 44,
-        "cost": 54
+        "cost": 55
       },
       "score_detail": {
         "accuracy": {
@@ -1162,7 +1162,7 @@
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1174,7 +1174,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1197,7 +1197,7 @@
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1220,7 +1220,7 @@
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1239,11 +1239,11 @@
               "name": "AA Cost / Solved Task",
               "value": 2.5288,
               "display": "$2.53/solved",
-              "score": 53.7,
+              "score": 54.6,
               "board_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1259,14 +1259,14 @@
         "accuracy": "AA Intelligence Index (medium) 30.9 → 48 · BenchLM 77.5 → 83",
         "long_context": "GDP.pdf (AA) (medium) 20.2% → 60",
         "agent": "Terminal-Bench 4.0 (AA) (medium) 29.8% → 44",
-        "cost": "AA Cost / Solved Task (medium) $2.53/solved → 54"
+        "cost": "AA Cost / Solved Task (medium) $2.53/solved → 55"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 55.75,
+      "composite_unrounded": 56.0,
       "composite_overall": 56
     },
     {
@@ -1284,7 +1284,7 @@
         "accuracy": 74,
         "long_context": 75,
         "agent": 65,
-        "cost": 45
+        "cost": 46
       },
       "score_detail": {
         "accuracy": {
@@ -1299,7 +1299,7 @@
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1311,7 +1311,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1334,7 +1334,7 @@
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1357,7 +1357,7 @@
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1376,11 +1376,11 @@
               "name": "AA Cost / Solved Task",
               "value": 3.944,
               "display": "$3.94/solved",
-              "score": 45.1,
+              "score": 45.9,
               "board_name": "Claude Sonnet 5.5 (High, Default Fallback)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1396,14 +1396,14 @@
         "accuracy": "AA Intelligence Index (high) 41.5 → 64 · BenchLM 77.5 → 83",
         "long_context": "GDP.pdf (AA) (high) 25.2% → 75",
         "agent": "Terminal-Bench 4.0 (AA) (high) 43.9% → 65",
-        "cost": "AA Cost / Solved Task (high) $3.94/solved → 45"
+        "cost": "AA Cost / Solved Task (high) $3.94/solved → 46"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 64.75,
+      "composite_unrounded": 65.0,
       "composite_overall": 65
     },
     {
@@ -1421,7 +1421,7 @@
         "accuracy": 80,
         "long_context": 74,
         "agent": 85,
-        "cost": 31
+        "cost": 32
       },
       "score_detail": {
         "accuracy": {
@@ -1436,7 +1436,7 @@
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1448,7 +1448,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1471,7 +1471,7 @@
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1494,7 +1494,7 @@
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1513,11 +1513,11 @@
               "name": "AA Cost / Solved Task",
               "value": 8.2047,
               "display": "$8.20/solved",
-              "score": 31.0,
+              "score": 31.5,
               "board_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1533,14 +1533,14 @@
         "accuracy": "AA Intelligence Index (xhigh) 49.9 → 77 · BenchLM 77.5 → 83",
         "long_context": "GDP.pdf (AA) (xhigh) 24.6% → 74",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 57.1% → 85",
-        "cost": "AA Cost / Solved Task (xhigh) $8.20/solved → 31"
+        "cost": "AA Cost / Solved Task (xhigh) $8.20/solved → 32"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 67.5,
+      "composite_unrounded": 67.75,
       "composite_overall": 68
     },
     {
@@ -1573,7 +1573,7 @@
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1585,7 +1585,7 @@
               "board_name": "Claude Sonnet 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1608,7 +1608,7 @@
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1631,7 +1631,7 @@
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1650,11 +1650,11 @@
               "name": "AA Cost / Solved Task",
               "value": 18.3098,
               "display": "$18.31/solved",
-              "score": 15.5,
+              "score": 15.8,
               "board_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1695,7 +1695,7 @@
         "accuracy": 53,
         "long_context": 46,
         "agent": 23,
-        "cost": 91
+        "cost": 66
       },
       "score_detail": {
         "accuracy": {
@@ -1710,7 +1710,7 @@
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1722,7 +1722,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1745,7 +1745,7 @@
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1768,7 +1768,7 @@
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1785,13 +1785,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 0.373,
-              "display": "$0.37/solved",
-              "score": 90.6,
+              "value": 1.3997,
+              "display": "$1.40/solved",
+              "score": 66.1,
               "board_name": "Claude Haiku 5.5 (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1807,15 +1807,15 @@
         "accuracy": "AA Intelligence Index (medium) 24.6 → 38 · BenchLM 63.3 → 68",
         "long_context": "GDP.pdf (AA) (medium) 15.2% → 46",
         "agent": "Terminal-Bench 4.0 (AA) (medium) 15.2% → 23",
-        "cost": "AA Cost / Solved Task (medium) $0.37/solved → 91"
+        "cost": "AA Cost / Solved Task (medium) $1.40/solved → 66"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 53.25,
-      "composite_overall": 53
+      "composite_unrounded": 47.0,
+      "composite_overall": 47
     },
     {
       "id": "claude_haiku_4_5_high",
@@ -1832,7 +1832,7 @@
         "accuracy": 57,
         "long_context": 52,
         "agent": 32,
-        "cost": 84
+        "cost": 57
       },
       "score_detail": {
         "accuracy": {
@@ -1847,7 +1847,7 @@
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1859,7 +1859,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1882,7 +1882,7 @@
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1905,7 +1905,7 @@
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1922,13 +1922,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 0.529,
-              "display": "$0.53/solved",
-              "score": 83.8,
+              "value": 2.2062,
+              "display": "$2.21/solved",
+              "score": 57.2,
               "board_name": "Claude Haiku 5.5 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -1944,15 +1944,15 @@
         "accuracy": "AA Intelligence Index (high) 30.0 → 46 · BenchLM 63.3 → 68",
         "long_context": "GDP.pdf (AA) (high) 17.2% → 52",
         "agent": "Terminal-Bench 4.0 (AA) (high) 21.7% → 32",
-        "cost": "AA Cost / Solved Task (high) $0.53/solved → 84"
+        "cost": "AA Cost / Solved Task (high) $2.21/solved → 57"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 56.25,
-      "composite_overall": 56
+      "composite_unrounded": 49.5,
+      "composite_overall": 50
     },
     {
       "id": "claude_haiku_4_5_xhigh",
@@ -1969,7 +1969,7 @@
         "accuracy": 61,
         "long_context": 54,
         "agent": 44,
-        "cost": 78
+        "cost": 50
       },
       "score_detail": {
         "accuracy": {
@@ -1984,7 +1984,7 @@
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -1996,7 +1996,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2019,7 +2019,7 @@
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2042,7 +2042,7 @@
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2059,13 +2059,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 0.7181,
-              "display": "$0.72/solved",
-              "score": 77.9,
+              "value": 3.1582,
+              "display": "$3.16/solved",
+              "score": 50.2,
               "board_name": "Claude Haiku 5.5 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2081,15 +2081,15 @@
         "accuracy": "AA Intelligence Index (xhigh) 34.6 → 53 · BenchLM 63.3 → 68",
         "long_context": "GDP.pdf (AA) (xhigh) 18.2% → 54",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 29.3% → 44",
-        "cost": "AA Cost / Solved Task (xhigh) $0.72/solved → 78"
+        "cost": "AA Cost / Solved Task (xhigh) $3.16/solved → 50"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 59.25,
-      "composite_overall": 59
+      "composite_unrounded": 52.25,
+      "composite_overall": 52
     },
     {
       "id": "claude_haiku_4_5_max",
@@ -2106,7 +2106,7 @@
         "accuracy": 62,
         "long_context": 62,
         "agent": 49,
-        "cost": 69
+        "cost": 41
       },
       "score_detail": {
         "accuracy": {
@@ -2121,7 +2121,7 @@
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -2133,7 +2133,7 @@
               "board_name": "Claude Haiku 5.5",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2156,7 +2156,7 @@
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2179,7 +2179,7 @@
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2196,13 +2196,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 1.125,
-              "display": "$1.12/solved",
-              "score": 69.3,
+              "value": 5.1052,
+              "display": "$5.11/solved",
+              "score": 40.8,
               "board_name": "Claude Haiku 5.5 (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2218,15 +2218,15 @@
         "accuracy": "AA Intelligence Index (max) 36.5 → 56 · BenchLM 63.3 → 68",
         "long_context": "GDP.pdf (AA) (max) 20.8% → 62",
         "agent": "Terminal-Bench 4.0 (AA) (max) 32.8% → 49",
-        "cost": "AA Cost / Solved Task (max) $1.12/solved → 69"
+        "cost": "AA Cost / Solved Task (max) $5.11/solved → 41"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 60.5,
-      "composite_overall": 60
+      "composite_unrounded": 53.5,
+      "composite_overall": 54
     },
     {
       "id": "gpt_astra_med",
@@ -2258,7 +2258,7 @@
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -2270,7 +2270,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2293,7 +2293,7 @@
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2316,7 +2316,7 @@
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2335,11 +2335,11 @@
               "name": "AA Cost / Solved Task",
               "value": 2.8356,
               "display": "$2.84/solved",
-              "score": 51.5,
+              "score": 52.3,
               "board_name": "GPT-6.2 Astra (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2395,7 +2395,7 @@
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -2407,7 +2407,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2430,7 +2430,7 @@
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2453,7 +2453,7 @@
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2472,11 +2472,11 @@
               "name": "AA Cost / Solved Task",
               "value": 3.4398,
               "display": "$3.44/solved",
-              "score": 47.8,
+              "score": 48.5,
               "board_name": "GPT-6.2 Astra (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2517,7 +2517,7 @@
         "accuracy": 97,
         "long_context": 84,
         "agent": 96,
-        "cost": 44
+        "cost": 45
       },
       "score_detail": {
         "accuracy": {
@@ -2532,7 +2532,7 @@
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -2544,7 +2544,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2567,7 +2567,7 @@
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2590,7 +2590,7 @@
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2609,11 +2609,11 @@
               "name": "AA Cost / Solved Task",
               "value": 4.082,
               "display": "$4.08/solved",
-              "score": 44.5,
+              "score": 45.2,
               "board_name": "GPT-6.2 Astra (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2629,14 +2629,14 @@
         "accuracy": "AA Intelligence Index (xhigh) 61.8 → 95 · BenchLM 91.3 → 98",
         "long_context": "GDP.pdf (AA) (xhigh) 28.0% → 84",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 64.1% → 96",
-        "cost": "AA Cost / Solved Task (xhigh) $4.08/solved → 44"
+        "cost": "AA Cost / Solved Task (xhigh) $4.08/solved → 45"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 80.25,
+      "composite_unrounded": 80.5,
       "composite_overall": 80
     },
     {
@@ -2669,7 +2669,7 @@
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -2681,7 +2681,7 @@
               "board_name": "GPT-6.2 Astra",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2704,7 +2704,7 @@
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2727,7 +2727,7 @@
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2746,11 +2746,11 @@
               "name": "AA Cost / Solved Task",
               "value": 6.4286,
               "display": "$6.43/solved",
-              "score": 35.7,
+              "score": 36.3,
               "board_name": "GPT-6.2 Astra (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2791,7 +2791,7 @@
         "accuracy": 86,
         "long_context": 87,
         "agent": 84,
-        "cost": 76
+        "cost": 78
       },
       "score_detail": {
         "accuracy": {
@@ -2806,7 +2806,7 @@
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -2818,7 +2818,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2841,7 +2841,7 @@
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2864,7 +2864,7 @@
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2883,11 +2883,11 @@
               "name": "AA Cost / Solved Task",
               "value": 0.7745,
               "display": "$0.77/solved",
-              "score": 76.5,
+              "score": 77.7,
               "board_name": "GPT-6.2 Sol (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2903,15 +2903,15 @@
         "accuracy": "AA Intelligence Index (medium) 52.4 → 81 · BenchLM 85.5 → 92",
         "long_context": "GDP.pdf (AA) (medium) 29.2% → 87",
         "agent": "Terminal-Bench 4.0 (AA) (medium) 56.1% → 84",
-        "cost": "AA Cost / Solved Task (medium) $0.77/solved → 76"
+        "cost": "AA Cost / Solved Task (medium) $0.77/solved → 78"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 83.25,
-      "composite_overall": 83
+      "composite_unrounded": 83.75,
+      "composite_overall": 84
     },
     {
       "id": "gpt_sol_high",
@@ -2928,7 +2928,7 @@
         "accuracy": 88,
         "long_context": 86,
         "agent": 87,
-        "cost": 71
+        "cost": 72
       },
       "score_detail": {
         "accuracy": {
@@ -2943,7 +2943,7 @@
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -2955,7 +2955,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -2978,7 +2978,7 @@
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3001,7 +3001,7 @@
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3020,11 +3020,11 @@
               "name": "AA Cost / Solved Task",
               "value": 1.0278,
               "display": "$1.03/solved",
-              "score": 71.0,
+              "score": 72.2,
               "board_name": "GPT-6.2 Sol (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3040,14 +3040,14 @@
         "accuracy": "AA Intelligence Index (high) 54.8 → 85 · BenchLM 85.5 → 92",
         "long_context": "GDP.pdf (AA) (high) 28.8% → 86",
         "agent": "Terminal-Bench 4.0 (AA) (high) 58.6% → 87",
-        "cost": "AA Cost / Solved Task (high) $1.03/solved → 71"
+        "cost": "AA Cost / Solved Task (high) $1.03/solved → 72"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 83.0,
+      "composite_unrounded": 83.25,
       "composite_overall": 83
     },
     {
@@ -3065,7 +3065,7 @@
         "accuracy": 89,
         "long_context": 85,
         "agent": 84,
-        "cost": 69
+        "cost": 70
       },
       "score_detail": {
         "accuracy": {
@@ -3080,7 +3080,7 @@
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -3092,7 +3092,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3115,7 +3115,7 @@
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3138,7 +3138,7 @@
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3157,11 +3157,11 @@
               "name": "AA Cost / Solved Task",
               "value": 1.1647,
               "display": "$1.16/solved",
-              "score": 68.6,
+              "score": 69.7,
               "board_name": "GPT-6.2 Sol (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3177,14 +3177,14 @@
         "accuracy": "AA Intelligence Index (xhigh) 55.6 → 86 · BenchLM 85.5 → 92",
         "long_context": "GDP.pdf (AA) (xhigh) 28.4% → 85",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 56.1% → 84",
-        "cost": "AA Cost / Solved Task (xhigh) $1.16/solved → 69"
+        "cost": "AA Cost / Solved Task (xhigh) $1.16/solved → 70"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 81.75,
+      "composite_unrounded": 82.0,
       "composite_overall": 82
     },
     {
@@ -3202,7 +3202,7 @@
         "accuracy": 90,
         "long_context": 90,
         "agent": 90,
-        "cost": 60
+        "cost": 62
       },
       "score_detail": {
         "accuracy": {
@@ -3217,7 +3217,7 @@
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -3229,7 +3229,7 @@
               "board_name": "GPT-6.2 Sol",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3252,7 +3252,7 @@
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3275,7 +3275,7 @@
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3294,11 +3294,11 @@
               "name": "AA Cost / Solved Task",
               "value": 1.7716,
               "display": "$1.77/solved",
-              "score": 60.5,
+              "score": 61.5,
               "board_name": "GPT-6.2 Sol (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3314,15 +3314,15 @@
         "accuracy": "AA Intelligence Index (max) 57.3 → 88 · BenchLM 85.5 → 92",
         "long_context": "GDP.pdf (AA) (max) 30.0% → 90",
         "agent": "Terminal-Bench 4.0 (AA) (max) 60.1% → 90",
-        "cost": "AA Cost / Solved Task (max) $1.77/solved → 60"
+        "cost": "AA Cost / Solved Task (max) $1.77/solved → 62"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 82.5,
-      "composite_overall": 82
+      "composite_unrounded": 83.0,
+      "composite_overall": 83
     },
     {
       "id": "gpt_luna_med",
@@ -3354,7 +3354,7 @@
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3379,7 +3379,7 @@
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3402,7 +3402,7 @@
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3419,13 +3419,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 0.2287,
-              "display": "$0.23/solved",
+              "value": 0.2486,
+              "display": "$0.25/solved",
               "score": 100.0,
               "board_name": "GPT-6 Luna (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3441,7 +3441,7 @@
         "accuracy": "AA Intelligence Index (medium) 18.5 → 28 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (medium) 13.8% → 41",
         "agent": "Terminal-Bench 4.0 (AA) (medium) 2.5% → 4",
-        "cost": "AA Cost / Solved Task (medium) $0.23/solved → 100"
+        "cost": "AA Cost / Solved Task (medium) $0.25/solved → 100"
       },
       "coverage": {
         "measured": 4,
@@ -3466,7 +3466,7 @@
         "accuracy": 33,
         "long_context": 54,
         "agent": 7,
-        "cost": 92
+        "cost": 91
       },
       "score_detail": {
         "accuracy": {
@@ -3481,7 +3481,7 @@
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3506,7 +3506,7 @@
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3529,7 +3529,7 @@
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3546,13 +3546,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 0.3396,
-              "display": "$0.34/solved",
-              "score": 92.4,
+              "value": 0.3934,
+              "display": "$0.39/solved",
+              "score": 91.0,
               "board_name": "GPT-6 Luna (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3568,14 +3568,14 @@
         "accuracy": "AA Intelligence Index (high) 21.5 → 33 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (high) 18.2% → 54",
         "agent": "Terminal-Bench 4.0 (AA) (high) 4.5% → 7",
-        "cost": "AA Cost / Solved Task (high) $0.34/solved → 92"
+        "cost": "AA Cost / Solved Task (high) $0.39/solved → 91"
       },
       "coverage": {
         "measured": 4,
         "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 46.5,
+      "composite_unrounded": 46.25,
       "composite_overall": 46
     },
     {
@@ -3593,7 +3593,7 @@
         "accuracy": 36,
         "long_context": 56,
         "agent": 12,
-        "cost": 87
+        "cost": 84
       },
       "score_detail": {
         "accuracy": {
@@ -3608,7 +3608,7 @@
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3633,7 +3633,7 @@
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3656,7 +3656,7 @@
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3673,13 +3673,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 0.4439,
-              "display": "$0.44/solved",
-              "score": 87.2,
+              "value": 0.5759,
+              "display": "$0.58/solved",
+              "score": 83.5,
               "board_name": "GPT-6 Luna (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3695,15 +3695,15 @@
         "accuracy": "AA Intelligence Index (xhigh) 23.5 → 36 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (xhigh) 18.6% → 56",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 8.1% → 12",
-        "cost": "AA Cost / Solved Task (xhigh) $0.44/solved → 87"
+        "cost": "AA Cost / Solved Task (xhigh) $0.58/solved → 84"
       },
       "coverage": {
         "measured": 4,
         "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 47.75,
-      "composite_overall": 48
+      "composite_unrounded": 47.0,
+      "composite_overall": 47
     },
     {
       "id": "gpt_luna_max",
@@ -3720,7 +3720,7 @@
         "accuracy": 43,
         "long_context": 68,
         "agent": 19,
-        "cost": 83
+        "cost": 79
       },
       "score_detail": {
         "accuracy": {
@@ -3735,7 +3735,7 @@
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3760,7 +3760,7 @@
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3783,7 +3783,7 @@
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3800,13 +3800,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 0.5455,
-              "display": "$0.55/solved",
-              "score": 83.2,
+              "value": 0.7315,
+              "display": "$0.73/solved",
+              "score": 78.9,
               "board_name": "GPT-6 Luna (Max)",
               "effort": "max",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3822,15 +3822,15 @@
         "accuracy": "AA Intelligence Index (max) 27.9 → 43 · not on BenchLM",
         "long_context": "GDP.pdf (AA) (max) 22.8% → 68",
         "agent": "Terminal-Bench 4.0 (AA) (max) 12.6% → 19",
-        "cost": "AA Cost / Solved Task (max) $0.55/solved → 83"
+        "cost": "AA Cost / Solved Task (max) $0.73/solved → 79"
       },
       "coverage": {
         "measured": 4,
         "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 53.25,
-      "composite_overall": 53
+      "composite_unrounded": 52.25,
+      "composite_overall": 52
     },
     {
       "id": "gemini_3_1_pro",
@@ -3875,7 +3875,7 @@
               "board_name": "Gemini 3.1 Pro Preview",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3898,7 +3898,7 @@
               "board_name": "Gemini 3.1 Pro Preview",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -3972,7 +3972,7 @@
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -3984,7 +3984,7 @@
               "board_name": "Gemini 4 Carbon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4007,7 +4007,7 @@
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4030,7 +4030,7 @@
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4049,11 +4049,11 @@
               "name": "AA Cost / Solved Task",
               "value": 11.2848,
               "display": "$11.28/solved",
-              "score": 24.9,
+              "score": 25.3,
               "board_name": "Gemini 4 Carbon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4100,7 +4100,7 @@
         "accuracy": 94,
         "long_context": 85,
         "agent": 97,
-        "cost": 22
+        "cost": 23
       },
       "score_detail": {
         "accuracy": {
@@ -4115,7 +4115,7 @@
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -4127,7 +4127,7 @@
               "board_name": "Gemini 4 Carbon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4150,7 +4150,7 @@
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4173,7 +4173,7 @@
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4192,11 +4192,11 @@
               "name": "AA Cost / Solved Task",
               "value": 12.8987,
               "display": "$12.90/solved",
-              "score": 22.3,
+              "score": 22.6,
               "board_name": "Gemini 4 Carbon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4212,15 +4212,15 @@
         "accuracy": "AA Intelligence Index (high) 60.1 → 93 · BenchLM 88.6 → 95",
         "long_context": "GDP.pdf (AA) (high) 28.4% → 85",
         "agent": "Terminal-Bench 4.0 (AA) (high) 65.2% → 97",
-        "cost": "AA Cost / Solved Task (high) $12.90/solved → 22"
+        "cost": "AA Cost / Solved Task (high) $12.90/solved → 23"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 74.5,
-      "composite_overall": 74
+      "composite_unrounded": 74.75,
+      "composite_overall": 75
     },
     {
       "id": "gemini_4_neon_med",
@@ -4258,7 +4258,7 @@
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -4270,7 +4270,7 @@
               "board_name": "Gemini 4 Neon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4293,7 +4293,7 @@
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4316,7 +4316,7 @@
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4335,11 +4335,11 @@
               "name": "AA Cost / Solved Task",
               "value": 3.4683,
               "display": "$3.47/solved",
-              "score": 47.6,
+              "score": 48.4,
               "board_name": "Gemini 4 Neon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4386,7 +4386,7 @@
         "accuracy": 96,
         "long_context": 100,
         "agent": 92,
-        "cost": 36
+        "cost": 37
       },
       "score_detail": {
         "accuracy": {
@@ -4401,7 +4401,7 @@
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -4413,7 +4413,7 @@
               "board_name": "Gemini 4 Neon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4436,7 +4436,7 @@
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4459,7 +4459,7 @@
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4478,11 +4478,11 @@
               "name": "AA Cost / Solved Task",
               "value": 6.2566,
               "display": "$6.26/solved",
-              "score": 36.2,
+              "score": 36.8,
               "board_name": "Gemini 4 Neon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4498,14 +4498,14 @@
         "accuracy": "AA Intelligence Index (high) 59.8 → 92 · BenchLM 92.5 → 99",
         "long_context": "GDP.pdf (AA) (high) 33.4% → 100",
         "agent": "Terminal-Bench 4.0 (AA) (high) 61.6% → 92",
-        "cost": "AA Cost / Solved Task (high) $6.26/solved → 36"
+        "cost": "AA Cost / Solved Task (high) $6.26/solved → 37"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 81.0,
+      "composite_unrounded": 81.25,
       "composite_overall": 81
     },
     {
@@ -4529,7 +4529,7 @@
         "accuracy": 97,
         "long_context": 84,
         "agent": 95,
-        "cost": 26
+        "cost": 27
       },
       "score_detail": {
         "accuracy": {
@@ -4544,7 +4544,7 @@
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -4556,7 +4556,7 @@
               "board_name": "Gemini 4 Neon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4579,7 +4579,7 @@
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4602,7 +4602,7 @@
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4621,11 +4621,11 @@
               "name": "AA Cost / Solved Task",
               "value": 10.4709,
               "display": "$10.47/solved",
-              "score": 26.3,
+              "score": 26.7,
               "board_name": "Gemini 4 Neon (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4641,14 +4641,14 @@
         "accuracy": "AA Intelligence Index (xhigh) 61.5 → 95 · BenchLM 92.5 → 99",
         "long_context": "GDP.pdf (AA) (xhigh) 28.0% → 84",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 63.6% → 95",
-        "cost": "AA Cost / Solved Task (xhigh) $10.47/solved → 26"
+        "cost": "AA Cost / Solved Task (xhigh) $10.47/solved → 27"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 75.5,
+      "composite_unrounded": 75.75,
       "composite_overall": 76
     },
     {
@@ -4687,7 +4687,7 @@
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -4699,7 +4699,7 @@
               "board_name": "Gemini 4 Argon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4722,7 +4722,7 @@
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4745,7 +4745,7 @@
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4764,11 +4764,11 @@
               "name": "AA Cost / Solved Task",
               "value": 18.0887,
               "display": "$18.09/solved",
-              "score": 15.8,
+              "score": 16.0,
               "board_name": "Gemini 4 Argon (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4830,7 +4830,7 @@
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -4842,7 +4842,7 @@
               "board_name": "Gemini 4 Argon",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4865,7 +4865,7 @@
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4888,7 +4888,7 @@
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4907,11 +4907,11 @@
               "name": "AA Cost / Solved Task",
               "value": 13.9798,
               "display": "$13.98/solved",
-              "score": 20.7,
+              "score": 21.1,
               "board_name": "Gemini 4 Argon (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -4958,7 +4958,7 @@
         "accuracy": 74,
         "long_context": 98,
         "agent": 44,
-        "cost": 59
+        "cost": 60
       },
       "score_detail": {
         "accuracy": {
@@ -4973,7 +4973,7 @@
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -4985,7 +4985,7 @@
               "board_name": "Gemini 4 Hydrogen",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5008,7 +5008,7 @@
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5031,7 +5031,7 @@
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5050,11 +5050,11 @@
               "name": "AA Cost / Solved Task",
               "value": 1.9401,
               "display": "$1.94/solved",
-              "score": 58.8,
+              "score": 59.8,
               "board_name": "Gemini 4 Hydrogen (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5070,14 +5070,14 @@
         "accuracy": "AA Intelligence Index (medium) 41.1 → 64 · BenchLM 79.1 → 85",
         "long_context": "GDP.pdf (AA) (medium) 32.8% → 98",
         "agent": "Terminal-Bench 4.0 (AA) (medium) 29.3% → 44",
-        "cost": "AA Cost / Solved Task (medium) $1.94/solved → 59"
+        "cost": "AA Cost / Solved Task (medium) $1.94/solved → 60"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 68.75,
+      "composite_unrounded": 69.0,
       "composite_overall": 69
     },
     {
@@ -5101,7 +5101,7 @@
         "accuracy": 82,
         "long_context": 90,
         "agent": 80,
-        "cost": 46
+        "cost": 47
       },
       "score_detail": {
         "accuracy": {
@@ -5116,7 +5116,7 @@
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -5128,7 +5128,7 @@
               "board_name": "Gemini 4 Hydrogen",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5151,7 +5151,7 @@
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5174,7 +5174,7 @@
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5193,11 +5193,11 @@
               "name": "AA Cost / Solved Task",
               "value": 3.6739,
               "display": "$3.67/solved",
-              "score": 46.5,
+              "score": 47.2,
               "board_name": "Gemini 4 Hydrogen (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5213,15 +5213,15 @@
         "accuracy": "AA Intelligence Index (high) 51.0 → 79 · BenchLM 79.1 → 85",
         "long_context": "GDP.pdf (AA) (high) 30.0% → 90",
         "agent": "Terminal-Bench 4.0 (AA) (high) 54.0% → 80",
-        "cost": "AA Cost / Solved Task (high) $3.67/solved → 46"
+        "cost": "AA Cost / Solved Task (high) $3.67/solved → 47"
       },
       "coverage": {
         "measured": 5,
         "total": 5,
         "provisional": 0
       },
-      "composite_unrounded": 74.5,
-      "composite_overall": 74
+      "composite_unrounded": 74.75,
+      "composite_overall": 75
     },
     {
       "id": "gemini_4_hydrogen_xhigh",
@@ -5259,7 +5259,7 @@
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -5271,7 +5271,7 @@
               "board_name": "Gemini 4 Hydrogen",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5294,7 +5294,7 @@
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5317,7 +5317,7 @@
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5336,11 +5336,11 @@
               "name": "AA Cost / Solved Task",
               "value": 5.8445,
               "display": "$5.84/solved",
-              "score": 37.5,
+              "score": 38.1,
               "board_name": "Gemini 4 Hydrogen (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5396,7 +5396,7 @@
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -5408,7 +5408,7 @@
               "board_name": "Gemini 3.8 Flash",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5431,7 +5431,7 @@
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5454,7 +5454,7 @@
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5473,11 +5473,11 @@
               "name": "AA Cost / Solved Task",
               "value": 8.6654,
               "display": "$8.67/solved",
-              "score": 29.9,
+              "score": 30.4,
               "board_name": "Gemini 3.8 Flash (Medium)",
               "effort": "medium",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5533,7 +5533,7 @@
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -5545,7 +5545,7 @@
               "board_name": "Gemini 3.8 Flash",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5568,7 +5568,7 @@
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5591,7 +5591,7 @@
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5610,11 +5610,11 @@
               "name": "AA Cost / Solved Task",
               "value": 9.8443,
               "display": "$9.84/solved",
-              "score": 27.5,
+              "score": 27.9,
               "board_name": "Gemini 3.8 Flash (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5660,7 +5660,7 @@
         "accuracy": 18,
         "long_context": 41,
         "agent": 2,
-        "cost": 37
+        "cost": 38
       },
       "score_detail": {
         "accuracy": {
@@ -5675,7 +5675,7 @@
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5700,7 +5700,7 @@
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5723,7 +5723,7 @@
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5742,11 +5742,11 @@
               "name": "AA Cost / Solved Task",
               "value": 5.9444,
               "display": "$5.94/solved",
-              "score": 37.2,
+              "score": 37.8,
               "board_name": "Gemini 3.5 Flash-Lite",
               "effort": null,
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5762,15 +5762,15 @@
         "accuracy": "AA Intelligence Index 11.7 → 18 · not on BenchLM",
         "long_context": "GDP.pdf (AA) 13.6% → 41",
         "agent": "Terminal-Bench 4.0 (AA) 1.0% → 2",
-        "cost": "AA Cost / Solved Task $5.94/solved → 37"
+        "cost": "AA Cost / Solved Task $5.94/solved → 38"
       },
       "coverage": {
         "measured": 4,
         "total": 4,
         "provisional": 0
       },
-      "composite_unrounded": 24.5,
-      "composite_overall": 24
+      "composite_unrounded": 24.75,
+      "composite_overall": 25
     },
     {
       "id": "grok_4_5_med",
@@ -5787,7 +5787,7 @@
         "accuracy": 62,
         "long_context": 70,
         "agent": 37,
-        "cost": 16
+        "cost": 8
       },
       "score_detail": {
         "accuracy": {
@@ -5802,7 +5802,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -5814,7 +5814,7 @@
               "board_name": "Grok 4.6",
               "effort": null,
               "inherited": true,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5837,7 +5837,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5860,7 +5860,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5877,13 +5877,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 17.5789,
-              "display": "$17.58/solved",
-              "score": 16.3,
+              "value": 26.697,
+              "display": "$26.70/solved",
+              "score": 8.4,
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5899,15 +5899,15 @@
         "accuracy": "AA Intelligence Index (high) 35.2 → 54 · BenchLM 65.3 → 70 (inherited from Grok 4.6)",
         "long_context": "GDP.pdf (AA) (high) 23.2% → 70",
         "agent": "Terminal-Bench 4.0 (AA) (high) 24.7% → 37",
-        "cost": "AA Cost / Solved Task (high) $17.58/solved → 16"
+        "cost": "AA Cost / Solved Task (high) $26.70/solved → 8"
       },
       "coverage": {
         "measured": 4,
         "total": 5,
         "provisional": 1
       },
-      "composite_unrounded": 46.25,
-      "composite_overall": 46
+      "composite_unrounded": 44.25,
+      "composite_overall": 44
     },
     {
       "id": "grok_4_5_high",
@@ -5924,7 +5924,7 @@
         "accuracy": 62,
         "long_context": 70,
         "agent": 37,
-        "cost": 16
+        "cost": 8
       },
       "score_detail": {
         "accuracy": {
@@ -5939,7 +5939,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -5951,7 +5951,7 @@
               "board_name": "Grok 4.6",
               "effort": null,
               "inherited": true,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5974,7 +5974,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -5997,7 +5997,7 @@
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -6014,13 +6014,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 17.5789,
-              "display": "$17.58/solved",
-              "score": 16.3,
+              "value": 26.697,
+              "display": "$26.70/solved",
+              "score": 8.4,
               "board_name": "Grok 4.7 (High)",
               "effort": "high",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -6036,15 +6036,15 @@
         "accuracy": "AA Intelligence Index (high) 35.2 → 54 · BenchLM 65.3 → 70 (inherited from Grok 4.6)",
         "long_context": "GDP.pdf (AA) (high) 23.2% → 70",
         "agent": "Terminal-Bench 4.0 (AA) (high) 24.7% → 37",
-        "cost": "AA Cost / Solved Task (high) $17.58/solved → 16"
+        "cost": "AA Cost / Solved Task (high) $26.70/solved → 8"
       },
       "coverage": {
         "measured": 4,
         "total": 5,
         "provisional": 1
       },
-      "composite_unrounded": 46.25,
-      "composite_overall": 46
+      "composite_unrounded": 44.25,
+      "composite_overall": 44
     },
     {
       "id": "grok_4_5_xhigh",
@@ -6061,7 +6061,7 @@
         "accuracy": 62,
         "long_context": 60,
         "agent": 38,
-        "cost": 12
+        "cost": 3
       },
       "score_detail": {
         "accuracy": {
@@ -6076,7 +6076,7 @@
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             },
             {
@@ -6088,7 +6088,7 @@
               "board_name": "Grok 4.6",
               "effort": null,
               "inherited": true,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -6111,7 +6111,7 @@
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -6134,7 +6134,7 @@
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -6151,13 +6151,13 @@
             {
               "bench": "aa_cost_solved",
               "name": "AA Cost / Solved Task",
-              "value": 21.9744,
-              "display": "$21.97/solved",
-              "score": 12.0,
+              "value": 35.1333,
+              "display": "$35.13/solved",
+              "score": 3.0,
               "board_name": "Grok 4.7 (Xhigh)",
               "effort": "xhigh",
               "inherited": false,
-              "as_of": "2026-12-10",
+              "as_of": "2026-12-11",
               "stale": false
             }
           ],
@@ -6173,15 +6173,15 @@
         "accuracy": "AA Intelligence Index (xhigh) 35.4 → 55 · BenchLM 65.3 → 70 (inherited from Grok 4.6)",
         "long_context": "GDP.pdf (AA) (xhigh) 20.0% → 60",
         "agent": "Terminal-Bench 4.0 (AA) (xhigh) 25.8% → 38",
-        "cost": "AA Cost / Solved Task (xhigh) $21.97/solved → 12"
+        "cost": "AA Cost / Solved Task (xhigh) $35.13/solved → 3"
       },
       "coverage": {
         "measured": 4,
         "total": 5,
         "provisional": 1
       },
-      "composite_unrounded": 43.0,
-      "composite_overall": 43
+      "composite_unrounded": 40.75,
+      "composite_overall": 41
     }
   ],
   "benchmarks": {
@@ -6192,7 +6192,7 @@
         "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
         "description": "Composite of 10 hard evals",
         "lower_better": false,
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6238,7 +6238,7 @@
         "url": "https://benchlm.ai/compare",
         "description": "Composite across verified benchmarks",
         "lower_better": false,
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6286,7 +6286,7 @@
         "url": "https://artificialanalysis.ai/evaluations/gdp-pdf",
         "description": "Reasoning & granular instruction following over long professional PDFs",
         "lower_better": false,
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6334,7 +6334,7 @@
         "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
         "description": "Agentic terminal tasks",
         "lower_better": false,
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "stale": false,
         "scope": "whole board",
         "top5": [
@@ -6382,43 +6382,43 @@
         "url": "https://artificialanalysis.ai/leaderboards/models",
         "description": "Expected $/solved task: AA Cost per Task ÷ (Intelligence Index / 100)",
         "lower_better": true,
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "stale": false,
         "scope": "tracked models",
         "top5": [
           {
             "model": "GPT-6 Luna (Medium)",
-            "value": "$0.23/solved"
+            "value": "$0.25/solved"
           },
           {
             "model": "GPT-6 Luna (High)",
-            "value": "$0.34/solved"
-          },
-          {
-            "model": "Claude Haiku 5.5 (Medium)",
-            "value": "$0.37/solved"
+            "value": "$0.39/solved"
           },
           {
             "model": "GPT-6 Luna (Xhigh)",
-            "value": "$0.44/solved"
+            "value": "$0.58/solved"
           },
           {
-            "model": "Claude Haiku 5.5 (High)",
-            "value": "$0.53/solved"
+            "model": "GPT-6 Luna (Max)",
+            "value": "$0.73/solved"
+          },
+          {
+            "model": "GPT-6.2 Sol (Medium)",
+            "value": "$0.77/solved"
           }
         ],
         "top3": [
           {
             "model": "GPT-6 Luna (Medium)",
-            "value": "$0.23/solved"
+            "value": "$0.25/solved"
           },
           {
             "model": "GPT-6 Luna (High)",
-            "value": "$0.34/solved"
+            "value": "$0.39/solved"
           },
           {
-            "model": "Claude Haiku 5.5 (Medium)",
-            "value": "$0.37/solved"
+            "model": "GPT-6 Luna (Xhigh)",
+            "value": "$0.58/solved"
           }
         ]
       }
@@ -6426,7 +6426,7 @@
   },
   "raw_benchmarks": {
     "benchlm": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "Claude Fable 5.2": 93.3,
         "Gemini 4 Neon": 92.5,
@@ -6481,7 +6481,7 @@
       }
     },
     "deepswe": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "gpt-6-astra (xhigh)": 74.115,
         "gemini-3-8-flash (high)": 73.8255,
@@ -6556,7 +6556,7 @@
       }
     },
     "metr": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "Claude 3.5 Sonnet (2024-06-20)": 0.1899,
         "Claude 3.5 Sonnet (2024-10-22)": 0.342,
@@ -6586,7 +6586,7 @@
       }
     },
     "aa_intelligence_index": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 30.8701,
         "Apodex 1.1": 13.7218,
@@ -6768,11 +6768,14 @@
         "MiniMax-M4 (Medium)": 41.2744,
         "MiniMax-M4 (Xhigh)": 41.6476,
         "MiniMax-M4 (High)": 40.2339,
-        "MiniMax-M4 (Low)": 40.1594
+        "MiniMax-M4 (Low)": 40.1594,
+        "Qwen4 35B A3B (High)": 22.9379,
+        "Qwen4 35B A3B (Low)": 22.826,
+        "Qwen4 35B A3B (Non-reasoning)": 13.6946
       }
     },
     "aa_terminalbench_v4": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "Gemini 4 Carbon (High)": 65.1515,
         "Claude Opus 5.5 (Max, Default Fallback)": 59.596,
@@ -7066,7 +7069,7 @@
       }
     },
     "aa_tau_banking": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "GPT-6 Astra (Max)": 41.4433,
         "GPT-6 Astra (Xhigh)": 43.0928,
@@ -7282,7 +7285,7 @@
       }
     },
     "aa_gdp": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 20.2,
         "Apodex 1.1": 11.2,
@@ -7469,11 +7472,14 @@
         "MiniMax-M4 (Medium)": 28.2,
         "MiniMax-M4 (Xhigh)": 27.0,
         "MiniMax-M4 (High)": 27.0,
-        "MiniMax-M4 (Low)": 26.2
+        "MiniMax-M4 (Low)": 26.2,
+        "Qwen4 35B A3B (High)": 13.2,
+        "Qwen4 35B A3B (Low)": 11.0,
+        "Qwen4 35B A3B (Non-reasoning)": 4.2
       }
     },
     "aa_cost_solved": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 2.5288,
         "Apodex 1.1": 5.5695,
@@ -7487,12 +7493,12 @@
         "MiMo-V2.6-Flash": 0.4791,
         "Solar Pro 4": 9.4267,
         "GLM-5.3-Flash": 2.0979,
-        "GPT-6 Luna (Xhigh)": 0.4439,
-        "Claude Haiku 5.5 (High)": 0.529,
-        "Grok 4.7 (Low)": 9.3865,
+        "GPT-6 Luna (Xhigh)": 0.5759,
+        "Claude Haiku 5.5 (High)": 2.2062,
+        "Grok 4.7 (Low)": 11.9451,
         "MiMo-V2.6-Pro": 0.859,
         "Claude Sonnet 5.5 (High, Default Fallback)": 3.944,
-        "Grok 4.7 (High)": 17.5789,
+        "Grok 4.7 (High)": 26.697,
         "MiniMax-M3": 6.7773,
         "Mistral Large 4 (Medium)": 6.119,
         "GPT-6.2 Sol (Xhigh)": 1.1647,
@@ -7502,11 +7508,11 @@
         "Claude Opus 5.5 (Max, Default Fallback)": 16.9749,
         "Qwen3.8 27B (Non-reasoning)": 46.1414,
         "Muse Spark Open (Xhigh)": 7.0963,
-        "GPT-6 Luna (Medium)": 0.2287,
+        "GPT-6 Luna (Medium)": 0.2486,
         "Muse Wonder (High)": 11.2532,
         "Mistral Small 4 (Reasoning)": 0.9287,
-        "Claude Haiku 5.5 (Xhigh)": 0.7181,
-        "Claude Haiku 5.5 (Low)": 0.235,
+        "Claude Haiku 5.5 (Xhigh)": 3.1582,
+        "Claude Haiku 5.5 (Low)": 0.6699,
         "Claude Opus 5.5 (Low, Default Fallback)": 2.8071,
         "Gemini 4 Argon (Medium)": 18.0887,
         "Ling 3.1 Flash 1019": 10.7408,
@@ -7514,19 +7520,19 @@
         "Muse Glimmer (High)": 2.3677,
         "GPT-6.2 Astra (Xhigh)": 4.082,
         "Claude Fable 5.2 (Max, Default Fallback)": 40.9763,
-        "Grok 4.7 (Xhigh)": 21.9744,
+        "Grok 4.7 (Xhigh)": 35.1333,
         "Nemotron 3 Ultra 550B A55B (Reasoning)": 21.2976,
-        "GPT-6 Luna (Non-reasoning)": 0.7563,
+        "GPT-6 Luna (Non-reasoning)": 1.0428,
         "Qwen3.8 27B (Medium)": 14.3301,
         "Kimi K3.1 Pro": 7.9074,
         "Beam 1.0": 1.6102,
-        "GPT-6 Luna (Max)": 0.5455,
+        "GPT-6 Luna (Max)": 0.7315,
         "GPT-6.2 Astra (Max)": 6.4286,
         "Claude Fable 5.2 (Xhigh, Default Fallback)": 23.8338,
         "Muse Ember (Xhigh)": 0.3402,
         "Gemini 4 Neon (Xhigh)": 10.4709,
-        "Claude Haiku 5.5 (Max)": 1.125,
-        "GPT-6 Luna (High)": 0.3396,
+        "Claude Haiku 5.5 (Max)": 5.1052,
+        "GPT-6 Luna (High)": 0.3934,
         "Qwen3.8 27B (Low)": 12.1511,
         "GPT-6.2 Sol (Medium)": 0.7745,
         "DeepSeek V4 Pro 0813 (Max)": 7.6708,
@@ -7539,14 +7545,14 @@
         "GPT-6.2 Sol (Max)": 1.7716,
         "GPT-6.2 Sol (Low)": 0.4527,
         "Granite 4.2 8B": 0.7937,
-        "Claude Haiku 5.5 (Medium)": 0.373,
+        "Claude Haiku 5.5 (Medium)": 1.3997,
         "Qwen3.8 27B (Xhigh)": 17.5676,
         "GPT-6.1 Terra (Max)": 1.8702,
         "Claude Sonnet 5.5 (Max, Default Fallback)": 18.3098,
         "Gemini 4 Carbon (Low)": 13.2667,
         "Inkling (High)": 5.5927,
         "Claude Sonnet 5.5 (Low, Default Fallback)": 1.9975,
-        "GPT-6 Luna (Low)": 0.0529,
+        "GPT-6 Luna (Low)": 0.0576,
         "DeepSeek V4.1 Flash 1017 (High)": 1.5871,
         "GPT-6.1 Terra (Medium)": 0.4429,
         "LFM3-1.7B": 2.8894,
@@ -7603,11 +7609,14 @@
         "MiniMax-M4 (Medium)": 3.4696,
         "MiniMax-M4 (Xhigh)": 4.3402,
         "MiniMax-M4 (High)": 3.8992,
-        "MiniMax-M4 (Low)": 3.2907
+        "MiniMax-M4 (Low)": 3.2907,
+        "Qwen4 35B A3B (High)": 1.7955,
+        "Qwen4 35B A3B (Low)": 1.6929,
+        "Qwen4 35B A3B (Non-reasoning)": 4.7459
       }
     },
     "aa_cost_per_task": {
-      "fetched_at": "2026-12-10",
+      "fetched_at": "2026-12-11",
       "values": {
         "Claude Sonnet 5.5 (Medium, Default Fallback)": 0.7807,
         "Apodex 1.1": 0.7642,
@@ -7621,12 +7630,12 @@
         "MiMo-V2.6-Flash": 0.1285,
         "Solar Pro 4": 1.3347,
         "GLM-5.3-Flash": 0.5833,
-        "GPT-6 Luna (Xhigh)": 0.1041,
-        "Claude Haiku 5.5 (High)": 0.1586,
-        "Grok 4.7 (Low)": 2.9222,
+        "GPT-6 Luna (Xhigh)": 0.135,
+        "Claude Haiku 5.5 (High)": 0.6613,
+        "Grok 4.7 (Low)": 3.7188,
         "MiMo-V2.6-Pro": 0.2572,
         "Claude Sonnet 5.5 (High, Default Fallback)": 1.6361,
-        "Grok 4.7 (High)": 6.1836,
+        "Grok 4.7 (High)": 9.391,
         "MiniMax-M3": 1.291,
         "Mistral Large 4 (Medium)": 1.4121,
         "GPT-6.2 Sol (Xhigh)": 0.648,
@@ -7636,11 +7645,11 @@
         "Claude Opus 5.5 (Max, Default Fallback)": 10.0364,
         "Qwen3.8 27B (Non-reasoning)": 4.6287,
         "Muse Spark Open (Xhigh)": 1.7657,
-        "GPT-6 Luna (Medium)": 0.0422,
+        "GPT-6 Luna (Medium)": 0.0459,
         "Muse Wonder (High)": 4.5605,
         "Mistral Small 4 (Reasoning)": 0.0399,
-        "Claude Haiku 5.5 (Xhigh)": 0.2484,
-        "Claude Haiku 5.5 (Low)": 0.0438,
+        "Claude Haiku 5.5 (Xhigh)": 1.0924,
+        "Claude Haiku 5.5 (Low)": 0.1247,
         "Claude Opus 5.5 (Low, Default Fallback)": 0.9755,
         "Gemini 4 Argon (Medium)": 8.6292,
         "Ling 3.1 Flash 1019": 3.1851,
@@ -7648,19 +7657,19 @@
         "Muse Glimmer (High)": 0.1494,
         "GPT-6.2 Astra (Xhigh)": 2.5211,
         "Claude Fable 5.2 (Max, Default Fallback)": 26.5386,
-        "Grok 4.7 (Xhigh)": 7.7715,
+        "Grok 4.7 (Xhigh)": 12.4254,
         "Nemotron 3 Ultra 550B A55B (Reasoning)": 2.5044,
-        "GPT-6 Luna (Non-reasoning)": 0.0714,
+        "GPT-6 Luna (Non-reasoning)": 0.0985,
         "Qwen3.8 27B (Medium)": 2.5081,
         "Kimi K3.1 Pro": 3.6812,
         "Beam 1.0": 0.2844,
-        "GPT-6 Luna (Max)": 0.152,
+        "GPT-6 Luna (Max)": 0.2038,
         "GPT-6.2 Astra (Max)": 3.9979,
         "Claude Fable 5.2 (Xhigh, Default Fallback)": 14.8286,
         "Muse Ember (Xhigh)": 0.1162,
         "Gemini 4 Neon (Xhigh)": 6.4448,
-        "Claude Haiku 5.5 (Max)": 0.411,
-        "GPT-6 Luna (High)": 0.0729,
+        "Claude Haiku 5.5 (Max)": 1.8652,
+        "GPT-6 Luna (High)": 0.0845,
         "Qwen3.8 27B (Low)": 1.9059,
         "GPT-6.2 Sol (Medium)": 0.4061,
         "DeepSeek V4 Pro 0813 (Max)": 1.7691,
@@ -7673,14 +7682,14 @@
         "GPT-6.2 Sol (Max)": 1.0144,
         "GPT-6.2 Sol (Low)": 0.1836,
         "Granite 4.2 8B": 0.0405,
-        "Claude Haiku 5.5 (Medium)": 0.0918,
+        "Claude Haiku 5.5 (Medium)": 0.3443,
         "Qwen3.8 27B (Xhigh)": 3.5323,
         "GPT-6.1 Terra (Max)": 0.9611,
         "Claude Sonnet 5.5 (Max, Default Fallback)": 10.0206,
         "Gemini 4 Carbon (Low)": 7.1866,
         "Inkling (High)": 0.617,
         "Claude Sonnet 5.5 (Low, Default Fallback)": 0.5113,
-        "GPT-6 Luna (Low)": 0.0051,
+        "GPT-6 Luna (Low)": 0.0056,
         "DeepSeek V4.1 Flash 1017 (High)": 0.4562,
         "GPT-6.1 Terra (Medium)": 0.1688,
         "LFM3-1.7B": 0.1732,
@@ -7737,7 +7746,10 @@
         "MiniMax-M4 (Medium)": 1.432,
         "MiniMax-M4 (Xhigh)": 1.8076,
         "MiniMax-M4 (High)": 1.5688,
-        "MiniMax-M4 (Low)": 1.3215
+        "MiniMax-M4 (Low)": 1.3215,
+        "Qwen4 35B A3B (High)": 0.4118,
+        "Qwen4 35B A3B (Low)": 0.3864,
+        "Qwen4 35B A3B (Non-reasoning)": 0.6499
       }
     }
   },
@@ -7768,9 +7780,9 @@
       "effort": "low",
       "effort_label": "Low",
       "effort_rank": 1,
-      "cost_per_task": 0.0051,
+      "cost_per_task": 0.0056,
       "intelligence_index": 9.67,
-      "cost_per_solved": 0.0529,
+      "cost_per_solved": 0.0576,
       "tracked": false,
       "board_name": "GPT-6 Luna (Low)"
     },
@@ -7780,23 +7792,23 @@
       "effort": "medium",
       "effort_label": "Medium",
       "effort_rank": 2,
-      "cost_per_task": 0.0422,
+      "cost_per_task": 0.0459,
       "intelligence_index": 18.45,
-      "cost_per_solved": 0.2287,
+      "cost_per_solved": 0.2486,
       "tracked": true,
       "board_name": "GPT-6 Luna (Medium)"
     },
     {
-      "model": "Claude Haiku 5.5",
-      "vendor": "Anthropic",
-      "effort": "low",
-      "effort_label": "Low",
-      "effort_rank": 1,
-      "cost_per_task": 0.0438,
-      "intelligence_index": 18.62,
-      "cost_per_solved": 0.235,
-      "tracked": false,
-      "board_name": "Claude Haiku 5.5 (Low)"
+      "model": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "effort": "high",
+      "effort_label": "High",
+      "effort_rank": 3,
+      "cost_per_task": 0.0845,
+      "intelligence_index": 21.48,
+      "cost_per_solved": 0.3934,
+      "tracked": true,
+      "board_name": "GPT-6 Luna (High)"
     },
     {
       "model": "GPT-6 Luna",
@@ -7804,35 +7816,23 @@
       "effort": "non-reasoning",
       "effort_label": "Non-reasoning",
       "effort_rank": 0,
-      "cost_per_task": 0.0714,
+      "cost_per_task": 0.0985,
       "intelligence_index": 9.44,
-      "cost_per_solved": 0.7563,
+      "cost_per_solved": 1.0428,
       "tracked": false,
       "board_name": "GPT-6 Luna (Non-reasoning)"
     },
     {
-      "model": "GPT-6 Luna",
-      "vendor": "OpenAI",
-      "effort": "high",
-      "effort_label": "High",
-      "effort_rank": 3,
-      "cost_per_task": 0.0729,
-      "intelligence_index": 21.48,
-      "cost_per_solved": 0.3396,
-      "tracked": true,
-      "board_name": "GPT-6 Luna (High)"
-    },
-    {
       "model": "Claude Haiku 5.5",
       "vendor": "Anthropic",
-      "effort": "medium",
-      "effort_label": "Medium",
-      "effort_rank": 2,
-      "cost_per_task": 0.0918,
-      "intelligence_index": 24.6,
-      "cost_per_solved": 0.373,
-      "tracked": true,
-      "board_name": "Claude Haiku 5.5 (Medium)"
+      "effort": "low",
+      "effort_label": "Low",
+      "effort_rank": 1,
+      "cost_per_task": 0.1247,
+      "intelligence_index": 18.62,
+      "cost_per_solved": 0.6699,
+      "tracked": false,
+      "board_name": "Claude Haiku 5.5 (Low)"
     },
     {
       "model": "GPT-6 Luna",
@@ -7840,35 +7840,11 @@
       "effort": "xhigh",
       "effort_label": "Xhigh",
       "effort_rank": 4,
-      "cost_per_task": 0.1041,
+      "cost_per_task": 0.135,
       "intelligence_index": 23.45,
-      "cost_per_solved": 0.4439,
+      "cost_per_solved": 0.5759,
       "tracked": true,
       "board_name": "GPT-6 Luna (Xhigh)"
-    },
-    {
-      "model": "GPT-6 Luna",
-      "vendor": "OpenAI",
-      "effort": "max",
-      "effort_label": "Max",
-      "effort_rank": 5,
-      "cost_per_task": 0.152,
-      "intelligence_index": 27.86,
-      "cost_per_solved": 0.5455,
-      "tracked": true,
-      "board_name": "GPT-6 Luna (Max)"
-    },
-    {
-      "model": "Claude Haiku 5.5",
-      "vendor": "Anthropic",
-      "effort": "high",
-      "effort_label": "High",
-      "effort_rank": 3,
-      "cost_per_task": 0.1586,
-      "intelligence_index": 29.98,
-      "cost_per_solved": 0.529,
-      "tracked": true,
-      "board_name": "Claude Haiku 5.5 (High)"
     },
     {
       "model": "GPT-6.2 Sol",
@@ -7883,16 +7859,28 @@
       "board_name": "GPT-6.2 Sol (Low)"
     },
     {
+      "model": "GPT-6 Luna",
+      "vendor": "OpenAI",
+      "effort": "max",
+      "effort_label": "Max",
+      "effort_rank": 5,
+      "cost_per_task": 0.2038,
+      "intelligence_index": 27.86,
+      "cost_per_solved": 0.7315,
+      "tracked": true,
+      "board_name": "GPT-6 Luna (Max)"
+    },
+    {
       "model": "Claude Haiku 5.5",
       "vendor": "Anthropic",
-      "effort": "xhigh",
-      "effort_label": "Xhigh",
-      "effort_rank": 4,
-      "cost_per_task": 0.2484,
-      "intelligence_index": 34.59,
-      "cost_per_solved": 0.7181,
+      "effort": "medium",
+      "effort_label": "Medium",
+      "effort_rank": 2,
+      "cost_per_task": 0.3443,
+      "intelligence_index": 24.6,
+      "cost_per_solved": 1.3997,
       "tracked": true,
-      "board_name": "Claude Haiku 5.5 (Xhigh)"
+      "board_name": "Claude Haiku 5.5 (Medium)"
     },
     {
       "model": "Gemini 4 Hydrogen",
@@ -7917,18 +7905,6 @@
       "cost_per_solved": 0.7745,
       "tracked": true,
       "board_name": "GPT-6.2 Sol (Medium)"
-    },
-    {
-      "model": "Claude Haiku 5.5",
-      "vendor": "Anthropic",
-      "effort": "max",
-      "effort_label": "Max",
-      "effort_rank": 5,
-      "cost_per_task": 0.411,
-      "intelligence_index": 36.53,
-      "cost_per_solved": 1.125,
-      "tracked": true,
-      "board_name": "Claude Haiku 5.5 (Max)"
     },
     {
       "model": "Claude Sonnet 5.5",
@@ -7965,6 +7941,18 @@
       "cost_per_solved": 1.1647,
       "tracked": true,
       "board_name": "GPT-6.2 Sol (Xhigh)"
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "vendor": "Anthropic",
+      "effort": "high",
+      "effort_label": "High",
+      "effort_rank": 3,
+      "cost_per_task": 0.6613,
+      "intelligence_index": 29.98,
+      "cost_per_solved": 2.2062,
+      "tracked": true,
+      "board_name": "Claude Haiku 5.5 (High)"
     },
     {
       "model": "GPT-6.2 Astra",
@@ -8051,6 +8039,18 @@
       "board_name": "GPT-6.2 Sol (Max)"
     },
     {
+      "model": "Claude Haiku 5.5",
+      "vendor": "Anthropic",
+      "effort": "xhigh",
+      "effort_label": "Xhigh",
+      "effort_rank": 4,
+      "cost_per_task": 1.0924,
+      "intelligence_index": 34.59,
+      "cost_per_solved": 3.1582,
+      "tracked": true,
+      "board_name": "Claude Haiku 5.5 (Xhigh)"
+    },
+    {
       "model": "GPT-6.2 Astra",
       "vendor": "OpenAI",
       "effort": "medium",
@@ -8073,6 +8073,18 @@
       "cost_per_solved": 3.944,
       "tracked": true,
       "board_name": "Claude Sonnet 5.5 (High, Default Fallback)"
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "vendor": "Anthropic",
+      "effort": "max",
+      "effort_label": "Max",
+      "effort_rank": 5,
+      "cost_per_task": 1.8652,
+      "intelligence_index": 36.53,
+      "cost_per_solved": 5.1052,
+      "tracked": true,
+      "board_name": "Claude Haiku 5.5 (Max)"
     },
     {
       "model": "Gemini 4 Hydrogen",
@@ -8147,18 +8159,6 @@
       "board_name": "Gemini 3.8 Flash (Medium)"
     },
     {
-      "model": "Grok 4.7",
-      "vendor": "xAI",
-      "effort": "low",
-      "effort_label": "Low",
-      "effort_rank": 1,
-      "cost_per_task": 2.9222,
-      "intelligence_index": 31.13,
-      "cost_per_solved": 9.3865,
-      "tracked": false,
-      "board_name": "Grok 4.7 (Low)"
-    },
-    {
       "model": "Gemini 3.8 Flash",
       "vendor": "Google",
       "effort": "high",
@@ -8205,6 +8205,18 @@
       "cost_per_solved": 6.6904,
       "tracked": true,
       "board_name": "Claude Opus 5.5 (High, Default Fallback)"
+    },
+    {
+      "model": "Grok 4.7",
+      "vendor": "xAI",
+      "effort": "low",
+      "effort_label": "Low",
+      "effort_rank": 1,
+      "cost_per_task": 3.7188,
+      "intelligence_index": 31.13,
+      "cost_per_solved": 11.9451,
+      "tracked": false,
+      "board_name": "Grok 4.7 (Low)"
     },
     {
       "model": "Gemini 4 Neon",
@@ -8267,18 +8279,6 @@
       "board_name": "Claude Opus 5.5 (Xhigh, Default Fallback)"
     },
     {
-      "model": "Grok 4.7",
-      "vendor": "xAI",
-      "effort": "high",
-      "effort_label": "High",
-      "effort_rank": 3,
-      "cost_per_task": 6.1836,
-      "intelligence_index": 35.18,
-      "cost_per_solved": 17.5789,
-      "tracked": true,
-      "board_name": "Grok 4.7 (High)"
-    },
-    {
       "model": "Gemini 4 Neon",
       "vendor": "Google",
       "effort": "xhigh",
@@ -8339,18 +8339,6 @@
       "board_name": "Gemini 4 Carbon (High)"
     },
     {
-      "model": "Grok 4.7",
-      "vendor": "xAI",
-      "effort": "xhigh",
-      "effort_label": "Xhigh",
-      "effort_rank": 4,
-      "cost_per_task": 7.7715,
-      "intelligence_index": 35.37,
-      "cost_per_solved": 21.9744,
-      "tracked": true,
-      "board_name": "Grok 4.7 (Xhigh)"
-    },
-    {
       "model": "Gemini 4 Argon",
       "vendor": "Google",
       "effort": "medium",
@@ -8375,6 +8363,18 @@
       "board_name": "Claude Fable 5.2 (High, Default Fallback)"
     },
     {
+      "model": "Grok 4.7",
+      "vendor": "xAI",
+      "effort": "high",
+      "effort_label": "High",
+      "effort_rank": 3,
+      "cost_per_task": 9.391,
+      "intelligence_index": 35.18,
+      "cost_per_solved": 26.697,
+      "tracked": true,
+      "board_name": "Grok 4.7 (High)"
+    },
+    {
       "model": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
       "effort": "max",
@@ -8397,6 +8397,18 @@
       "cost_per_solved": 16.9749,
       "tracked": true,
       "board_name": "Claude Opus 5.5 (Max, Default Fallback)"
+    },
+    {
+      "model": "Grok 4.7",
+      "vendor": "xAI",
+      "effort": "xhigh",
+      "effort_label": "Xhigh",
+      "effort_rank": 4,
+      "cost_per_task": 12.4254,
+      "intelligence_index": 35.37,
+      "cost_per_solved": 35.1333,
+      "tracked": true,
+      "board_name": "Grok 4.7 (Xhigh)"
     },
     {
       "model": "Claude Fable 5.2",

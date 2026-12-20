@@ -42,22 +42,58 @@ const getCoverage = (m) => m.coverage || {
   provisional: Object.values(m.score_detail || {}).reduce((sum, det) => sum + (det.inputs || []).filter(i => i.inherited).length, 0),
 };
 
+const dimScore = (m, k) => (m.per_priority_unrounded && m.per_priority_unrounded[k] != null)
+  ? m.per_priority_unrounded[k]
+  : (m.per_priority ? m.per_priority[k] : null);
+
+function compareModels(a, b) {
+  const ca = a.composite_unrounded ?? (a.composite_overall ?? -1);
+  const cb = b.composite_unrounded ?? (b.composite_overall ?? -1);
+  if (cb !== ca) return cb - ca;
+  const aa = dimScore(a, 'accuracy') ?? -1;
+  const ab = dimScore(b, 'accuracy') ?? -1;
+  if (ab !== aa) return ab - aa;
+  const ga = dimScore(a, 'agent') ?? -1;
+  const gb = dimScore(b, 'agent') ?? -1;
+  if (gb !== ga) return gb - ga;
+  return String(a.name || '').localeCompare(String(b.name || ''));
+}
+
+function competitionRank(list, scoreFn, targetScore) {
+  if (targetScore == null) return '—';
+  let better = 0;
+  for (const item of list) {
+    const s = scoreFn(item);
+    if (s != null && s > targetScore) better += 1;
+  }
+  return 1 + better;
+}
+
 function renderDebugTab(d) {
   const w = d.weights;
   const dims = Object.keys(w);
   const cb = d.composite_basis || { included: dims, excluded: {} };
   const incW = cb.included.reduce((t, k) => t + w[k], 0);
-  const rows = [...d.models].sort((a, b) => (b.composite_unrounded ?? -1) - (a.composite_unrounded ?? -1));
-  const rankIn = (m, k) => 1 + d.models.filter(o => o.per_priority[k] != null && o.per_priority[k] > m.per_priority[k]).length;
+  const rows = [...d.models].sort(compareModels);
+  const rankIn = (m, k) => competitionRank(d.models, o => dimScore(o, k), dimScore(m, k));
   const excluded = Object.entries(cb.excluded || {});
 
-  const leaderRows = rows.map((m, i) => `<tr><td>${i + 1}. ${esc(m.name)} <span class="tier-chip" style="font-size:10px;padding:1px 5px;margin-left:4px;">${esc(m.target_effort)} effort</span></td><td>${m.composite_unrounded ?? '—'}</td><td>${m.composite_overall ?? '—'}</td></tr>`).join('');
+  const leaderRows = rows.map(m => {
+    const r = m.composite_unrounded != null
+      ? competitionRank(rows, x => x.composite_unrounded, m.composite_unrounded) + '.'
+      : '—';
+    return `<tr><td>${r} ${esc(m.name)} <span class="tier-chip" style="font-size:10px;padding:1px 5px;margin-left:4px;">${esc(m.target_effort)} effort</span></td><td>${m.composite_unrounded ?? '—'}</td><td>${m.composite_overall ?? '—'}</td></tr>`;
+  }).join('');
 
-  const cards = rows.map((m, idx) => {
+  const cards = rows.map(m => {
     const pp = m.per_priority;
     const cov = getCoverage(m);
+    const compRank = m.composite_unrounded != null
+      ? competitionRank(rows, x => x.composite_unrounded, m.composite_unrounded) + '.'
+      : '—';
     const lines = dims.map(k => {
       const v = pp[k];
+      const vu = dimScore(m, k);
       const inComp = cb.included.includes(k);
       const eff = inComp && incW ? w[k] / incW : 0;
       const det = (m.score_detail || {})[k] || { status: 'none', inputs: [], missing: [] };
@@ -72,7 +108,7 @@ function renderDebugTab(d) {
         const runName = i.effort ? `${esc(i.name)} (${esc(i.effort)})` : esc(i.name);
         return `${runName}: ${esc(i.display)} → <b>${Math.round(i.score)}</b>${flags ? ` <span class="dbg-flag">(${flags})</span>` : ''}`;
       });
-      if (det.inputs.length > 1) inputs.push(`mean of ${det.inputs.length} = ${esc(v)}`);
+      if (det.inputs.length > 1) inputs.push(`mean of ${det.inputs.length} = ${esc(vu != null ? vu.toFixed(2) : v)}`);
       if (det.missing.length) inputs.push(`not listed on ${esc(det.missing.join(', '))}`);
       if (!inComp) inputs.push('not in composite: most models have no data for this priority');
       const safeStatus = safeCssToken(det.status || 'none');
@@ -81,13 +117,16 @@ function renderDebugTab(d) {
         <td>${v ?? '—'}</td>
         <td>${v != null ? '#' + rankIn(m, k) : '—'}</td>
         <td>${inComp ? '× ' + eff.toFixed(2) : '—'}</td>
-        <td>${inComp && v != null ? (v * eff).toFixed(2) : '—'}</td>
+        <td>${inComp && vu != null ? (vu * eff).toFixed(2) : '—'}</td>
       </tr><tr><td colspan="5" class="dbg-basis">${inputs.join('<br>') || 'No benchmark data yet.'}</td></tr>`;
     }).join('');
-    const formula = cb.included.map(k => `${pp[k] ?? '—'}×${(w[k] / incW).toFixed(2)}`).join(' + ') + ` = ${m.composite_unrounded ?? '—'} → ${m.composite_overall ?? '—'}`;
+    const formula = cb.included.map(k => {
+      const vu = dimScore(m, k);
+      return `${vu != null ? vu.toFixed(2) : '—'}×${(w[k] / incW).toFixed(2)}`;
+    }).join(' + ') + ` = ${m.composite_unrounded ?? '—'} → ${m.composite_overall ?? '—'}`;
     return `<div class="dbg-card">
       <div class="dbg-head">
-        <div class="model-name-row"><p class="model-name">${idx + 1}. ${esc(m.name)}</p>${m.tier ? `<span class="tier-chip">${esc(m.tier)}</span>` : ''}${m.target_effort ? `<span class="tier-chip">${esc(m.target_effort)} effort</span>` : ''}${isProvisional(m) ? `<span class="calibrating-chip" title="${cov.measured}/${cov.total} benchmarks measured">Provisional (${cov.measured}/${cov.total})</span>` : `<span class="new-chip">${cov.measured}/${cov.total} measured</span>`}</div>
+        <div class="model-name-row"><p class="model-name">${compRank} ${esc(m.name)}</p>${m.tier ? `<span class="tier-chip">${esc(m.tier)}</span>` : ''}${m.target_effort ? `<span class="tier-chip">${esc(m.target_effort)} effort</span>` : ''}${isProvisional(m) ? `<span class="calibrating-chip" title="${cov.measured}/${cov.total} benchmarks measured">Provisional (${cov.measured}/${cov.total})</span>` : `<span class="new-chip">${cov.measured}/${cov.total} measured</span>`}</div>
         <span class="dbg-total">Composite <b>${m.composite_overall ?? '—'}</b></span>
       </div>
       <table class="dbg-table">
@@ -116,7 +155,7 @@ function renderDebugTab(d) {
 
     <p class="section-label">Per model: every input behind every score</p>
     ${cards}
-    <p class="cl-note">How a raw result becomes 0–100: most benchmarks use <b>value ÷ best on that leaderboard × 100</b>. Time horizons span orders of magnitude, so those lose <b>25 points per doubling</b> away from the best. A model a leaderboard hasn't tested yet borrows the result of its newest older version, if that version is less than one major version back, and is marked <b>Provisional (X/Y)</b> showing the ratio of directly measured to total benchmarks until the board lists it. A board that hasn't tested any model released in the last 90 days is dropped rather than left to feed old results. Cost efficiency uses AA Cost per Solved Task (AA Cost per Task ÷ Intelligence Index) scaled across tracked models on a log scale: the lowest $/solved task scores 100, the highest 0. When a leaderboard can't be fetched, its last good values stay in use with their date shown. All numbers are computed by refresh.py; none are typed in by hand.</p>
+    <p class="cl-note">How a raw result becomes 0–100: linear benchmarks use <b>value ÷ best on that leaderboard × 100</b> (Accuracy: AA Intelligence Index v5.1, AA Omniscience Accuracy &amp; Non-Hallucination, BenchLM; Long context: GDP.pdf v1.1; Agent: Terminal-Bench 4.1, AutomationBench, FrontierCode 2.0, Terminal-Bench Science). Cost efficiency uses AA Cost per Solved Task (AA Cost per Task ÷ Intelligence Index) log-scaled across tracked models: the lowest $/solved task scores 100, the highest 0. The Singularity Gate (post-cutoff scientific discovery tasks) is tracked in the Efficiency and Benchmark details tabs as a reference board without altering the 4-priority composite. All numbers are computed by refresh.py; none are typed in by hand.</p>
   `;
 }
 
@@ -242,9 +281,9 @@ function recomputeWithWeights(d, w) {
       m.composite_unrounded = null;
       m.composite_overall = null;
     } else {
-      const raw = included.reduce((s, k) => s + m.per_priority[k] * decW[k], 0) / incSum;
-      m.composite_unrounded = Math.round(raw * 100) / 100;
-      m.composite_overall = Math.round(raw);
+      const raw = included.reduce((s, k) => s + dimScore(m, k) * decW[k], 0) / incSum;
+      m.composite_unrounded = Math.round((raw + 1e-12) * 100) / 100;
+      m.composite_overall = Math.round(raw + 1e-12);
     }
   }
 }
@@ -330,7 +369,7 @@ function updateSliderUI() {
 function toggleWeightLock(k) {
   lockedWeights[k] = !lockedWeights[k];
   const lockedCount = weightKeys.filter(key => lockedWeights[key]).length;
-  if (lockedCount >= weightKeys.length) {
+  if (lockedCount >= weightKeys.length - 1) {
     lockedWeights[k] = false;
   }
   updateSliderUI();
@@ -653,7 +692,7 @@ function renderFilterBar(d, activeModels) {
         </div>
       ` : ''}
       <details class="filter-model-details" data-filter-details ${modelDetailsOpen ? 'open' : ''}>
-        <summary class="filter-summary">Filter by model (${activeBaseCount}/${allBaseModels.length} models · ${activeModels.length}/${d.models.length} configs)</summary>
+        <summary class="filter-model-summary">Filter by model (${activeBaseCount}/${allBaseModels.length} models · ${activeModels.length}/${d.models.length} configs)</summary>
         <div class="model-filter-head-actions">
           <button type="button" class="filter-reset-link" data-action="set-all-base" data-include="true">Select all</button>
           <span>·</span>
@@ -682,6 +721,7 @@ async function load() {
 }
 
 const effState = {
+  source: 'aa',
   maxCost: '',
   maxSolved: '',
   scope: 'all',
@@ -695,8 +735,14 @@ function fmtUsdTask(v) {
   return v < 0.01 ? '$' + v.toFixed(3) : '$' + v.toFixed(2);
 }
 
+function fmtSubPct(v) {
+  if (v == null || isNaN(v)) return '—';
+  return v < 0.05 ? '<0.1%' : v.toFixed(1) + '%';
+}
+
 function getFilteredSortedEfficiency(d) {
-  const all = d.efficiency || [];
+  const isSg = effState.source === 'sg';
+  const all = isSg ? (d.singularity_gate || []) : (d.efficiency || []);
   const maxStr = String(effState.maxCost ?? '').trim();
   const maxVal = maxStr === '' ? NaN : parseFloat(maxStr);
   const hasMax = maxStr !== '' && !isNaN(maxVal) && maxVal >= 0;
@@ -706,11 +752,12 @@ function getFilteredSortedEfficiency(d) {
   const hasMaxSolved = maxSolvedStr !== '' && !isNaN(maxSolvedVal) && maxSolvedVal >= 0;
 
   const rows = all.filter(r => {
-    if (!filterState.vendors.has(r.vendor)) return false;
+    if (r.vendor && !filterState.vendors.has(r.vendor)) return false;
     if (filterState.excludedBaseModels.has(r.model)) return false;
     if (effState.excludedEfforts.has(r.effort)) return false;
     if (effState.scope === 'tracked' && !r.tracked) return false;
     if (hasMax) {
+      if (r.cost_per_task == null) return false;
       const cmpVal = r.cost_per_task < 0.01 ? r.cost_per_task : Math.round(r.cost_per_task * 100) / 100;
       if (cmpVal > maxVal + 1e-9) return false;
     }
@@ -726,10 +773,10 @@ function getFilteredSortedEfficiency(d) {
   const key = effState.sortKey;
   rows.sort((a, b) => {
     if (key === 'model') {
-      return (a.model.localeCompare(b.model) * dir) || (a.effort_rank - b.effort_rank);
+      return (a.model.localeCompare(b.model) * dir) || ((a.effort_rank ?? 0) - (b.effort_rank ?? 0));
     }
     if (key === 'effort') {
-      return ((a.effort_rank - b.effort_rank) * dir) || a.model.localeCompare(b.model);
+      return (((a.effort_rank ?? 0) - (b.effort_rank ?? 0)) * dir) || a.model.localeCompare(b.model);
     }
     const va = a[key];
     const vb = b[key];
@@ -737,13 +784,21 @@ function getFilteredSortedEfficiency(d) {
     if (va == null) return 1;
     if (vb == null) return -1;
     if (va !== vb) return (va - vb) * dir;
-    return a.model.localeCompare(b.model) || (a.effort_rank - b.effort_rank);
+    return a.model.localeCompare(b.model) || ((a.effort_rank ?? 0) - (b.effort_rank ?? 0));
   });
   return rows;
 }
 
 function renderEfficiencyShell(d) {
-  const cols = [
+  const isSg = effState.source === 'sg';
+  const cols = isSg ? [
+    { key: 'model', label: 'Model' },
+    { key: 'effort', label: 'Effort' },
+    { key: 'score', label: 'Score', title: 'Mean score over 46 post-cutoff scientific discovery tasks (± SE)' },
+    { key: 'cost_per_task', label: 'API $/Task', title: 'Average API USD cost per answered task' },
+    { key: 'sub_pct_100', label: 'Sub %/100', title: '% of one week\'s limit on a $200 plan per 100 tasks' },
+    { key: 'cost_per_solved', label: '$/Solved', title: 'Expected API USD per solved task = API $/Task ÷ (Score / 100)' },
+  ] : [
     { key: 'model', label: 'Model' },
     { key: 'effort', label: 'Effort' },
     { key: 'cost_per_task', label: 'Cost / Task' },
@@ -755,7 +810,8 @@ function renderEfficiencyShell(d) {
   ).join('');
 
   const effMap = new Map();
-  for (const r of (d.efficiency || [])) {
+  const srcRows = isSg ? (d.singularity_gate || []) : (d.efficiency || []);
+  for (const r of srcRows) {
     if (!effMap.has(r.effort)) {
       effMap.set(r.effort, { effort: r.effort, label: r.effort_label, rank: r.effort_rank ?? 0 });
     }
@@ -765,9 +821,27 @@ function renderEfficiencyShell(d) {
     `<button type="button" class="filter-chip" data-eff-effort="${esc(e.effort)}">${esc(e.label)}</button>`
   ).join('');
 
+  const scopeAllLabel = isSg ? 'All SG models' : 'All AA efforts';
+  const noteHtml = isSg
+    ? `Post-cutoff scientific discovery tasks from <a href="https://singularitygate.org/" target="_blank" rel="noopener noreferrer">The Singularity Gate</a> (46 tasks, lab agentic harness, web off). Sub %/100 is weekly usage on a $200 plan per 100 tasks; $/Solved divides API $/Task by (Score ÷ 100). Kept outside the 4-priority composite because only a subset of tracked model×effort configs are published.`
+    : `Actual USD cost per Artificial Analysis Intelligence Index task (<code>intelligenceIndexCostPerTask</code>) across all published reasoning efforts for tracked model families. $/Solved divides Cost/Task by (AA Intelligence Index ÷ 100).`;
+
   return `
     <div class="dbg-card">
       <div class="eff-controls">
+        <div class="eff-row">
+          <div class="eff-input-wrap">
+            <span class="filter-label" style="min-width:auto;">Source:</span>
+            <div class="filter-chips" style="flex:0 1 auto;">
+              <button type="button" class="filter-chip" data-eff-source="aa">Artificial Analysis (AA II)</button>
+              <button type="button" class="filter-chip" data-eff-source="sg">Singularity Gate (Discovery)</button>
+            </div>
+          </div>
+          <div class="filter-chips" style="flex:0 1 auto;">
+            <button type="button" class="filter-chip" data-eff-scope="all">${scopeAllLabel}</button>
+            <button type="button" class="filter-chip" data-eff-scope="tracked">Tracked only</button>
+          </div>
+        </div>
         <div class="eff-row">
           <div class="eff-input-wrap">
             <span class="filter-label" style="min-width:auto;">Max Cost/Task:</span>
@@ -783,14 +857,10 @@ function renderEfficiencyShell(d) {
               <button type="button" class="filter-chip" data-eff-preset="5">≤ $5.00</button>
             </div>
           </div>
-          <div class="filter-chips" style="flex:0 1 auto;">
-            <button type="button" class="filter-chip" data-eff-scope="all">All AA efforts</button>
-            <button type="button" class="filter-chip" data-eff-scope="tracked">Tracked only</button>
-          </div>
         </div>
         <div class="eff-row">
           <div class="eff-input-wrap">
-            <span class="filter-label" style="min-width:auto;" title="Expected USD per solved task: Cost/Task ÷ (AA Intelligence Index / 100)">Max $/Solved:</span>
+            <span class="filter-label" style="min-width:auto;" title="Expected USD per solved task">Max $/Solved:</span>
             <div class="eff-input-group">
               <span class="eff-prefix">$</span>
               <input id="eff-max-solved" class="eff-input" type="number" step="0.5" min="0" placeholder="No limit" value="${esc(effState.maxSolved)}">
@@ -827,7 +897,7 @@ function renderEfficiencyShell(d) {
         </table>
       </div>
     </div>
-    <p class="cl-note">Actual USD cost per Artificial Analysis Intelligence Index task (<code>intelligenceIndexCostPerTask</code>) across all published reasoning efforts for tracked model families. $/Solved divides Cost/Task by (AA Intelligence Index ÷ 100).</p>
+    <p class="cl-note">${noteHtml}</p>
   `;
 }
 
@@ -835,11 +905,24 @@ function updateEfficiencyTable() {
   if (!currentData) return;
   const tbody = document.getElementById('eff-table-body');
   if (!tbody) return;
-  const allRows = currentData.efficiency || [];
+  const isSg = effState.source === 'sg';
+  const allRows = isSg ? (currentData.singularity_gate || []) : (currentData.efficiency || []);
   const rows = getFilteredSortedEfficiency(currentData);
+  const colSpan = isSg ? 6 : 5;
 
   if (rows.length === 0) {
-    tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:20px 0;">No models match this cost limit, effort, or company filter.</td></tr>';
+    tbody.innerHTML = `<tr><td colspan="${colSpan}" style="text-align:center;color:var(--text-muted);padding:20px 0;">No models match this cost limit, effort, or company filter.</td></tr>`;
+  } else if (isSg) {
+    tbody.innerHTML = rows.map(r => `
+      <tr>
+        <td>${esc(r.model)}${r.tracked ? '<span class="eff-tracked-dot" title="Exact config in main dashboard scoring"></span>' : ''}</td>
+        <td><span class="tier-chip">${esc(r.effort_label)}</span></td>
+        <td><b>${r.score != null ? r.score.toFixed(1) + '%' : '—'}</b>${r.se != null ? ` <span style="color:var(--text-dim);font-size:11px;">±${r.se.toFixed(1)}</span>` : ''}</td>
+        <td>${fmtUsdTask(r.cost_per_task)}</td>
+        <td>${fmtSubPct(r.sub_pct_100)}</td>
+        <td>${r.cost_per_solved != null ? fmtUsdTask(r.cost_per_solved) : '—'}</td>
+      </tr>
+    `).join('');
   } else {
     tbody.innerHTML = rows.map(r => `
       <tr>
@@ -853,13 +936,21 @@ function updateEfficiencyTable() {
   }
 
   const countEl = document.getElementById('eff-count');
-  if (countEl) countEl.textContent = `Showing ${rows.length} of ${allRows.length} AA model × effort configs`;
+  if (countEl) {
+    countEl.textContent = isSg
+      ? `Showing ${rows.length} of ${allRows.length} Singularity Gate model × effort configs`
+      : `Showing ${rows.length} of ${allRows.length} AA model × effort configs`;
+  }
 
   const clearBtn = document.getElementById('eff-clear-btn');
   if (clearBtn) clearBtn.style.display = String(effState.maxCost ?? '').trim() !== '' ? 'inline' : 'none';
 
   const clearSolvedBtn = document.getElementById('eff-solved-clear-btn');
   if (clearSolvedBtn) clearSolvedBtn.style.display = String(effState.maxSolved ?? '').trim() !== '' ? 'inline' : 'none';
+
+  document.querySelectorAll('[data-eff-source]').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.effSource === effState.source);
+  });
 
   document.querySelectorAll('[data-eff-preset]').forEach(btn => {
     const val = btn.dataset.effPreset;
@@ -900,6 +991,20 @@ function updateEfficiencyTable() {
     const arrow = th.querySelector('.sort-arrow');
     if (arrow) arrow.textContent = active ? (effState.sortDir === 'asc' ? '▲' : '▼') : '';
   });
+}
+
+function setEffSource(src) {
+  if (src !== 'aa' && src !== 'sg') return;
+  if (effState.source === src) return;
+  effState.source = src;
+  effState.excludedEfforts.clear();
+  effState.sortKey = src === 'sg' ? 'score' : 'cost_per_task';
+  effState.sortDir = src === 'sg' ? 'desc' : 'asc';
+  const pane = document.getElementById('pane-efficiency');
+  if (pane && currentData) {
+    pane.innerHTML = renderEfficiencyShell(currentData);
+    updateEfficiencyTable();
+  }
 }
 
 function handleEffMaxCost(val) {
@@ -950,7 +1055,7 @@ function toggleEffSort(key) {
     effState.sortDir = effState.sortDir === 'asc' ? 'desc' : 'asc';
   } else {
     effState.sortKey = key;
-    effState.sortDir = key === 'intelligence_index' ? 'desc' : 'asc';
+    effState.sortDir = (key === 'intelligence_index' || key === 'score') ? 'desc' : 'asc';
   }
   updateEfficiencyTable();
 }
@@ -958,8 +1063,7 @@ function toggleEffSort(key) {
 function render(d) {
   renderWeightPanel();
 
-  const activeModels = d.models.filter(isModelActive)
-    .sort((a,b) => (b.composite_unrounded ?? (b.composite_overall ?? -1)) - (a.composite_unrounded ?? (a.composite_overall ?? -1)));
+  const activeModels = d.models.filter(isModelActive).sort(compareModels);
 
   const filterContainer = document.getElementById('filter-bar-container');
   if (filterContainer) {
@@ -986,23 +1090,19 @@ function render(d) {
   const others = displayModels.length > 1 ? displayModels.slice(1) : [];
 
   const ranked = (priority) => {
-    const sorted = [...activeModels].sort((a,b) => {
-      const sa = a.per_priority[priority];
-      const sb = b.per_priority[priority];
-      if (sa == null && sb == null) return 0;
+    const sorted = [...activeModels].sort((a, b) => {
+      const sa = dimScore(a, priority);
+      const sb = dimScore(b, priority);
+      if (sa == null && sb == null) return compareModels(a, b);
       if (sa == null) return 1;
       if (sb == null) return -1;
-      return sb - sa;
+      if (sb !== sa) return sb - sa;
+      return compareModels(a, b);
     });
     return dedupByBase(sorted);
   };
   const rank = (model, priority) => {
-    const list = ranked(priority);
-    const idx = list.findIndex(m => m.id === model.id);
-    if (idx !== -1) return idx + 1;
-    const myScore = model.per_priority[priority];
-    if (myScore == null) return '—';
-    return 1 + list.filter(m => m.per_priority[priority] != null && m.per_priority[priority] > myScore).length;
+    return competitionRank(ranked(priority), m => dimScore(m, priority), dimScore(model, priority));
   };
 
   const wMap = { accuracy: 'acc', long_context: 'ctx', agent: 'agent', cost: 'cost' };
@@ -1031,7 +1131,7 @@ function render(d) {
         <div class="winner-head">
           <div>
             <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;">
-              <span class="badge">${isFiltered ? 'Filtered #1' : 'Recommended'}</span>
+              <span class="badge">${overallModel.composite_overall == null ? 'Unranked' : (isFiltered ? 'Filtered #1' : 'Recommended')}</span>
               <button type="button" class="hide-btn" style="font-size:11px;border:0.5px solid var(--border);border-radius:var(--radius-sm);padding:2px 7px;" title="Exclude ${esc(overallModel.name)}" data-action="toggle-model" data-model-id="${esc(overallModel.id)}">✕ Exclude</button>
             </div>
             <p class="winner-name">${esc(overallModel.name)}</p>
@@ -1095,8 +1195,9 @@ function render(d) {
         if (!rankedList.length || !rankedList.some(m => m.per_priority[k] != null)) {
           return `<div class="pri-card"><p class="pri-tag">${labels[k] || k}</p><p class="pri-summary">No active models for this priority with current filters.</p></div>`;
         }
-        return `<div class="pri-card"><p class="pri-tag">${labels[k] || k}</p><table class="pri-rank">${rankedList.map((m, i) => {
+        return `<div class="pri-card"><p class="pri-tag">${labels[k] || k}</p><table class="pri-rank">${rankedList.map(m => {
           const score = m.per_priority[k];
+          const rNum = competitionRank(rankedList, x => dimScore(x, k), dimScore(m, k));
           const det = (m.score_detail || {})[k] || {};
           const st = det.status;
           const dCov = det.coverage || {
@@ -1106,9 +1207,29 @@ function render(d) {
           };
           const provBadge = st === 'provisional' ? `<span class="est-chip" title="${dCov.measured} of ${dCov.total} benchmarks measured (${dCov.provisional} prov.)">prov. (${dCov.measured}/${dCov.total})</span>` : '';
           const effBadge = m.target_effort ? `<span class="tier-chip" style="font-size:10px;padding:1px 5px;margin-left:4px;">${esc(m.target_effort)}</span>` : '';
-          return `<tr><td>${i+1}. ${esc(m.name)}${effBadge}${provBadge}</td><td>${score != null ? score : '—'}</td></tr>`;
+          return `<tr><td>${rNum !== '—' ? rNum + '.' : '—'} ${esc(m.name)}${effBadge}${provBadge}</td><td>${score != null ? score : '—'}</td></tr>`;
         }).join('')}</table></div>`;
       }).join('')}
+      ${(d.reference_benchmarks || []).length ? `
+        <p class="section-label" style="margin-top:8px;">Reference benchmarks (not in composite)</p>
+        <div class="bench-grid">
+          ${d.reference_benchmarks.map(b => {
+            const benchHref = safeHttpsUrl(b.url);
+            return `
+            <div class="bench-card">
+              <div class="bench-head">
+                <p class="bench-name">${esc(b.name)}</p>
+                ${benchHref ? `<a class="bench-link" href="${esc(benchHref)}" target="_blank" rel="noopener noreferrer">open ↗</a>` : ''}
+              </div>
+              <p class="bench-desc">${esc(b.description)}${b.as_of ? ` · ${esc(b.scope || 'whole board')} · fetched ${esc(fmt(b.as_of))}` : ''}${b.stale ? ' <span class="calibrating-chip">stale</span>' : ''}</p>
+              <table class="bench-table">
+                ${(b.top5 || b.top3 || []).map((row,i) => `<tr><td>${i+1}. ${esc(row.model)}</td><td>${esc(row.value)}</td></tr>`).join('')}
+              </table>
+            </div>
+          `;
+          }).join('')}
+        </div>
+      ` : ''}
     </div>
 
     <div class="tabs">
@@ -1140,7 +1261,16 @@ function render(d) {
               const rep = entries[0];
               const baseActive = filterState.vendors.has(vendor) && !filterState.excludedBaseModels.has(baseName);
               const anyProv = entries.some(isProvisional);
-              const repCov = getCoverage(rep);
+              const anyPartial = entries.some(e => Object.values(e.score_detail || {}).some(det => det.status === 'partial' || det.status === 'none'));
+              const covs = entries.map(getCoverage);
+              const minMeas = Math.min(...covs.map(c => c.measured));
+              const maxTot = Math.max(...covs.map(c => c.total));
+              const missingBoards = [...new Set(entries.flatMap(e => Object.values(e.score_detail || {}).flatMap(det => det.missing || [])))];
+              const covChip = anyProv
+                ? `<span class="calibrating-chip" title="Some benchmarks inherited from older versions">Provisional</span>`
+                : (anyPartial
+                  ? `<span class="est-chip" title="${missingBoards.length ? 'Missing on: ' + esc(missingBoards.join(', ')) : 'Partial benchmark coverage'}">${minMeas}/${maxTot} measured (partial)</span>`
+                  : `<span class="cov-chip" title="All ${maxTot} benchmarks directly measured">${maxTot}/${maxTot} measured</span>`);
               const effortChips = entries.length > 1
                 ? entries.map(e => `<span class="tier-chip">${esc(EFFORT_DISPLAY[(e.target_effort || '').toLowerCase()] || e.target_effort)}</span>`).join('')
                 : (rep.target_effort ? `<span class="tier-chip">${esc(EFFORT_DISPLAY[rep.target_effort.toLowerCase()] || rep.target_effort)}</span>` : '');
@@ -1172,9 +1302,7 @@ function render(d) {
                       <p class="model-name">${esc(baseName)}</p>
                       ${rep.tier ? `<span class="tier-chip">${esc(rep.tier)}</span>` : ''}
                       ${effortChips}
-                      ${anyProv
-                        ? `<span class="calibrating-chip" title="Some benchmarks inherited from older versions">Provisional</span>`
-                        : `<span class="cov-chip" title="All ${repCov.total} benchmarks directly measured">${repCov.measured}/${repCov.total} measured</span>`}
+                      ${covChip}
                       ${!isNaN(daysSince(rep.released)) && daysSince(rep.released) <= 14 ? `<span class="new-chip">${daysSince(rep.released)}d ago</span>` : ''}
                     </div>
                     <p class="model-vendor">${fmt(rep.released)}</p>
@@ -1198,6 +1326,26 @@ function render(d) {
           </div>
         `;
       }).join('')}
+      ${(d.reference_benchmarks || []).length ? `
+        <p class="section-label" style="margin-top:8px;">Reference benchmarks (not in composite)</p>
+        <div class="bench-grid">
+          ${d.reference_benchmarks.map(b => {
+            const benchHref = safeHttpsUrl(b.url);
+            return `
+            <div class="bench-card">
+              <div class="bench-head">
+                <p class="bench-name">${esc(b.name)}</p>
+                ${benchHref ? `<a class="bench-link" href="${esc(benchHref)}" target="_blank" rel="noopener noreferrer">open ↗</a>` : ''}
+              </div>
+              <p class="bench-desc">${esc(b.description)}${b.as_of ? ` · ${esc(b.scope || 'whole board')} · fetched ${esc(fmt(b.as_of))}` : ''}${b.stale ? ' <span class="calibrating-chip">stale</span>' : ''}</p>
+              <table class="bench-table">
+                ${(b.top5 || b.top3 || []).map((row,i) => `<tr><td>${i+1}. ${esc(row.model)}</td><td>${esc(row.value)}</td></tr>`).join('')}
+              </table>
+            </div>
+          `;
+          }).join('')}
+        </div>
+      ` : ''}
     </div>
 
     <div id="pane-details" class="tab-pane ${activeTab === 'details' ? 'active' : ''}">
@@ -1224,6 +1372,26 @@ function render(d) {
           </div>
         `;
       }).join('')}
+      ${(d.reference_benchmarks || []).length ? `
+        <p class="section-label" style="margin-top:8px;">Reference benchmarks (not in composite)</p>
+        <div class="bench-grid">
+          ${d.reference_benchmarks.map(b => {
+            const benchHref = safeHttpsUrl(b.url);
+            return `
+            <div class="bench-card">
+              <div class="bench-head">
+                <p class="bench-name">${esc(b.name)}</p>
+                ${benchHref ? `<a class="bench-link" href="${esc(benchHref)}" target="_blank" rel="noopener noreferrer">open ↗</a>` : ''}
+              </div>
+              <p class="bench-desc">${esc(b.description)}${b.as_of ? ` · ${esc(b.scope || 'whole board')} · fetched ${esc(fmt(b.as_of))}` : ''}${b.stale ? ' <span class="calibrating-chip">stale</span>' : ''}</p>
+              <table class="bench-table">
+                ${(b.top5 || b.top3 || []).map((row,i) => `<tr><td>${i+1}. ${esc(row.model)}</td><td>${esc(row.value)}</td></tr>`).join('')}
+              </table>
+            </div>
+          `;
+          }).join('')}
+        </div>
+      ` : ''}
     </div>
 
     <div id="pane-efficiency" class="tab-pane ${activeTab === 'efficiency' ? 'active' : ''}">
@@ -1332,6 +1500,11 @@ function render(d) {
     const scopeBtn = e.target.closest('[data-eff-scope]');
     if (scopeBtn) {
       setEffScope(scopeBtn.dataset.effScope);
+      return;
+    }
+    const sourceBtn = e.target.closest('[data-eff-source]');
+    if (sourceBtn) {
+      setEffSource(sourceBtn.dataset.effSource);
       return;
     }
   });

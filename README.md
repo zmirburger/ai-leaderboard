@@ -33,14 +33,15 @@ To change weights, edit `data.json` and re-run `refresh.py` (or adjust custom we
 
 ## Tracked benchmarks
 
-**Agent:** DeepSWE, Terminal-Bench 4.0 (AA), τ-Bench Banking (AA), METR Time Horizon
-**Accuracy:** AA Intelligence Index, BenchLM
-**Long context:** GDP.pdf (AA)
+**Agent:** Terminal-Bench 4.1 (AA), AutomationBench (AA), FrontierCode 2.0 (AA), Terminal-Bench Science (AA)
+**Accuracy:** AA Intelligence Index v5.1, AA Omniscience Accuracy, AA Omniscience Non-Hallucination, BenchLM
+**Long context:** GDP.pdf v1.1 (AA)
 **Cost:** AA Cost / Solved Task (AA Cost per Task ÷ Intelligence Index)
+**Reference (Efficiency & Details tabs):** The Singularity Gate (post-cutoff scientific discovery, `API $/Task`, `Sub %/100`, `$/Solved`)
 
 ## Tracked vendors
 
-Anthropic (Claude Fable/Opus/Sonnet/Haiku), OpenAI (GPT Astra/Sol/Luna), Google (Gemini Carbon/Neon/Argon/Hydrogen/Pro/Flash/Flash-Lite), xAI (Grok)
+Anthropic (Claude Fable/Opus/Sonnet/Haiku), OpenAI (GPT Astra/Sol/Terra/Luna), Google (Gemini Carbon/Neon/Hydrogen/Helium), xAI (Grok)
 
 ## Hosting
 

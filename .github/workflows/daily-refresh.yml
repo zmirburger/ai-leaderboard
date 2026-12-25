@@ -2,8 +2,8 @@ name: Daily refresh
 
 on:
   schedule:
-    # 00:00 UTC daily = 08:00 MYT (UTC+8)
-    - cron: "0 0 * * *"
+    # 23:17 UTC daily = 07:17 MYT (UTC+8), off-peak queue
+    - cron: "17 23 * * *"
   workflow_dispatch:  # allow manual triggers from the Actions tab
 
 permissions: {}

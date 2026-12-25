@@ -30,8 +30,6 @@ jobs:
 
       - name: Run refresh.py
         run: python refresh.py
-        env:
-          AA_API_KEY: ${{ secrets.AA_API_KEY }}
 
       - name: Upload refreshed data.json
         uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808 # v4.3.3

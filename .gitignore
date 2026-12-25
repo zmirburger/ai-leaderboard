@@ -5,6 +5,16 @@ venv/
 .DS_Store
 Thumbs.db
 .env
+.env.*
+!.env*.example
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+*.session
+*cookies*.txt
+.dev.vars
 .autopilot
 .drift/
 AGENT.md*
